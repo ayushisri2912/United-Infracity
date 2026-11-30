@@ -12,6 +12,7 @@ import Specifications from '../components/home/Specifications';
 import AboutAwasthiGroup from '../components/home/AboutAwasthiGroup';
 import GroupProjects from '../components/home/GroupProjects';
 import EnquirySection from '../components/home/EnquirySection';
+import AboutUnitedInfracity from '../components/home/AboutUnitedInfracity';
 
 export default function Home() {
   useEffect(() => {
@@ -23,9 +24,13 @@ export default function Home() {
       {/* 1. Hero Banner Slider */}
       <HeroBannerSlider />
 
+
+     <AboutUnitedInfracity/>
+
       {/* 2. Pioneers of Modern Urban Development (Hero Story) */}
       <HeroSection />
 
+      
       {/* 3. Creating Landmarks That Inspire Generations (About Section) */}
       <AboutSection />
 

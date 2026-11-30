@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useModal } from '../../context/ModalContext';
+import { Download, ArrowUpRight } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import useImageReveal from '../../hooks/useImageReveal';
@@ -11,7 +11,6 @@ if (typeof window !== 'undefined') {
 
 export default function HeroSection() {
   const navigate = useNavigate();
-  const { openEnquire } = useModal();
 
   const sectionRef = useRef(null);
   const contentColRef = useRef(null);
@@ -200,29 +199,36 @@ export default function HeroSection() {
 
             {/* Action Buttons */}
             <div className="gsap-about-fade flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-              {/* Primary Button: Solid Black with Smooth Golden Sliding-Fill Hover Animation */}
+              {/* Primary Button: Explore Our Developments (from 1st image) */}
               <button
                 onClick={() => {
-                  navigate('/about');
+                  navigate('/projects/residential');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="relative overflow-hidden group px-7 py-3.5 bg-[#111111] text-white font-medium text-xs uppercase tracking-[0.18em] rounded-none transition-colors duration-400 cursor-pointer flex items-center justify-center gap-2.5 shadow-xs"
+                className="group relative inline-flex items-center justify-center gap-4 overflow-hidden bg-[#B29458] px-7 py-3.5 text-[#141414] transition-colors duration-500 hover:text-white cursor-pointer"
               >
-                {/* Sliding Golden Fill Layer */}
-                <span className="absolute inset-0 bg-[#B99A55] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-400 ease-out z-0" />
-                <span className="relative z-10 flex items-center gap-2 group-hover:text-[#111111] transition-colors duration-400">
-                  <span>Discover Our Journey</span>
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+                {/* Button Hover Effect */}
+                <span className="absolute inset-0 bg-[#141414] translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out" />
+
+                <span className="relative z-10 text-xs font-semibold tracking-[0.12em] uppercase">
+                  Explore Our Developments
                 </span>
+
+                <ArrowUpRight
+                  size={17}
+                  className="relative z-10 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                />
               </button>
 
-              {/* Secondary Button: Clean Outlined Rectangular Button */}
-              <button
-                onClick={openEnquire}
-                className="px-7 py-3.5 bg-transparent hover:bg-[#111111] border border-[#B99A55] text-[#111111] hover:text-white font-medium text-xs uppercase tracking-[0.18em] rounded-none transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer shadow-xs"
+              {/* Secondary Button: Download Brochure Button (as in reference image) */}
+              <a
+                href="/assets/United Orchid Brochure _16-11-26.pdf"
+                download="United Orchid Brochure.pdf"
+                className="px-7 py-3.5 bg-[#C09A58] hover:bg-[#111111] text-[#141414] hover:text-white font-semibold text-xs uppercase tracking-[0.16em] rounded-none transition-all duration-300 flex items-center justify-center gap-2.5 cursor-pointer shadow-xs"
               >
-                <span>Schedule Consultation</span>
-              </button>
+                <Download size={16} strokeWidth={2.2} className="shrink-0 transition-transform duration-300 group-hover:translate-y-0.5" />
+                <span>Download Brochure</span>
+              </a>
             </div>
 
           </div>

@@ -446,7 +446,8 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
             Awasthi Group Legacy
           </span>
           <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-2xl">
-            ABOUT US
+            ABOUT UNITED INFRACITY
+
           </h1>
 
           <div className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#C5A059] to-transparent mx-auto rounded-full mt-2" />

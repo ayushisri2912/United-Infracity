@@ -51,11 +51,11 @@ export default function Footer() {
   ];
 
   return (
-    <footer id="footer" className="bg-[#161513] text-stone-200 border-t-4 border-[#D4AF37] pt-6 sm:pt-7 lg:pt-8 pb-3 sm:pb-3.5 relative overflow-hidden font-montserrat">
+    <footer id="footer" className="bg-[#161513] text-stone-200 border-t-4 border-[#D4AF37] pt-5 sm:pt-6 pb-2.5 sm:pb-3 relative overflow-hidden font-montserrat">
       <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
         
         {/* PART 1: Top Bar - Branding & Quick Action */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-6 pb-5 sm:pb-6 border-b border-stone-800">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-5 pb-4 sm:pb-5 border-b border-stone-800">
           <div className="flex flex-wrap items-center gap-4 sm:gap-5">
             <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex items-center gap-3.5 group">
               <img
@@ -108,16 +108,16 @@ export default function Footer() {
         </div>
 
         {/* PART 2: Main Content Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 lg:gap-9 py-5 sm:py-6 border-b border-stone-800">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 py-4 sm:py-5 border-b border-stone-800 items-start">
           
           {/* Col 1: Corporate Profile & Social */}
-          <div className="space-y-5">
+          <div className="space-y-4">
             <p className="text-stone-300 text-sm sm:text-[15px] leading-relaxed font-light">
                Thoughtfully designed spac
                           </p>
             
-            <div className="pt-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37] block mb-3">
+            <div className="pt-1">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37] block mb-2.5">
                 Official Media Channels
               </span>
               <div className="flex items-center gap-3">
@@ -128,7 +128,7 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.name}
-                    className="w-10 h-10 rounded-full bg-stone-800 border border-[#D4AF37]/40 text-stone-200 flex items-center justify-center transition-all duration-300 hover:bg-[#D4AF37] hover:border-[#D4AF37] hover:text-stone-950 hover:scale-110 shadow-sm cursor-pointer"
+                    className="w-9 h-9 rounded-full bg-stone-800 border border-[#D4AF37]/40 text-stone-200 flex items-center justify-center transition-all duration-300 hover:bg-[#D4AF37] hover:border-[#D4AF37] hover:text-stone-950 hover:scale-110 shadow-sm cursor-pointer"
                     title={social.name}
                   >
                     {social.svg}
@@ -137,14 +137,14 @@ export default function Footer() {
               </div>
             </div>
 
-            <div className="pt-1">
+            <div className="pt-0.5">
               <span className="text-xs text-stone-400">
                 Official Portal: <a href="https://www.unitedinfracity.com" target="_blank" rel="noopener noreferrer" className="text-[#D4AF37] hover:underline font-medium">www.unitedinfracity.com</a>
               </span>
             </div>
 
             {/* Minimal RERA & Collection Account Details Link */}
-            <div className="pt-1">
+            <div className="pt-0.5">
               <Link
                 to="/contact#rera-details"
                 onClick={handleReraLinkClick}
@@ -158,27 +158,25 @@ export default function Footer() {
           </div>
 
           {/* Col 2: Navigation */}
-          <div className="space-y-4">
+          <div className="space-y-3.5">
             <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
               Navigation
             </h4>
-            <ul className="space-y-2.5 font-light">
+            <ul className="space-y-2 font-light">
               {[
-                { name: 'Home Gateway', path: '/' },
-                { name: 'Brand Story', path: '/about' },
-                { name: 'Our Mentor Profile', path: '/about/mentor' },
-                { name: 'Management Team', path: '/about/management' },
-                { name: 'Resident Reviews', path: '/testimonials' },
-                { name: 'Blog & Insights', path: '/blog' },
-                { name: 'News & Events', path: '/news-events' },
-                { name: 'Press & Coverage', path: '/press-coverage' }
+                { name: 'Home', path: '/' },
+                { name: 'About Us', path: '/about' },
+                { name: 'Projects', path: '/projects/residential' },
+                { name: 'Testimonials', path: '/testimonials' },
+                { name: 'Media', path: '/blog' },
+                { name: 'Contact Us', path: '/contact' }
               ].map((item) => (
-                <li key={item.path}>
+                <li key={item.name}>
                   <button
                     onClick={() => handleLinkClick(item.path)}
                     className="group flex items-center gap-2 text-stone-300 hover:text-[#D4AF37] transition-colors text-left text-sm sm:text-[15px] cursor-pointer"
                   >
-                    <ArrowRight className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all" />
+                    <ArrowRight className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all shrink-0" />
                     <span>{item.name}</span>
                   </button>
                 </li>
@@ -187,11 +185,11 @@ export default function Footer() {
           </div>
 
           {/* Col 3: Portfolios */}
-          <div className="space-y-4">
+          <div className="space-y-3.5">
             <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
               Our Portfolios
             </h4>
-            <ul className="space-y-2.5 font-light">
+            <ul className="space-y-2 font-light">
               {[
                 { name: 'Ongoing Residential', path: '/projects/residential' },
                 { name: 'Ongoing Commercial', path: '/projects/commercial' },
@@ -204,7 +202,7 @@ export default function Footer() {
                     onClick={() => handleLinkClick(item.path)}
                     className="group flex items-center gap-2 text-stone-300 hover:text-[#D4AF37] transition-colors text-left text-sm sm:text-[15px] cursor-pointer"
                   >
-                    <ArrowRight className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all" />
+                    <ArrowRight className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all shrink-0" />
                     <span>{item.name}</span>
                   </button>
                 </li>
@@ -213,11 +211,11 @@ export default function Footer() {
           </div>
 
           {/* Col 4: Corporate Headquarters & Official Contact */}
-          <div className="space-y-4">
+          <div className="space-y-3.5">
             <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
               Registered & Site Office
             </h4>
-            <div className="space-y-3.5 text-sm sm:text-[15px] text-stone-300 font-light leading-relaxed">
+            <div className="space-y-2.5 text-sm sm:text-[15px] text-stone-300 font-light leading-relaxed">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4.5 h-4.5 text-[#D4AF37] shrink-0 mt-0.5" />
                 <a
@@ -227,7 +225,6 @@ export default function Footer() {
                   className="hover:text-[#D4AF37] transition-colors group cursor-pointer"
                   title="Open Registered Office in Google Maps"
                 >
-                  <strong className="text-white block font-medium group-hover:text-[#D4AF37] transition-colors">Registered Office:</strong>
                   560/109, RWS Compound (Near Lal Hospital), Krishna Nagar, Kanpur Road, Lucknow – 226023, UP.
                 </a>
               </div>
@@ -240,11 +237,10 @@ export default function Footer() {
                   className="hover:text-[#D4AF37] transition-colors group cursor-pointer"
                   title="Open Site Address in Google Maps"
                 >
-                  <strong className="text-white block font-medium group-hover:text-[#D4AF37] transition-colors">Site Address:</strong>
                   Plot No. 6C/GH-2, Vrindavan Yojana Phase-1, Lucknow.
                 </a>
               </div>
-              <div className="flex items-center gap-2.5 pt-1">
+              <div className="flex items-center gap-2.5 pt-0.5">
                 <Phone className="w-4 h-4 text-[#D4AF37] shrink-0" />
                 <a href="tel:+916391579595" className="hover:text-[#D4AF37] transition-colors font-medium text-white">
                   +91 6391579595
@@ -262,7 +258,7 @@ export default function Footer() {
         </div>
 
         {/* PART 3: Bottom Bar */}
-        <div className="pt-3 sm:pt-3.5 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-sm sm:text-[14px] text-stone-300 font-normal text-center sm:text-left">
+        <div className="pt-2.5 sm:pt-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm sm:text-[14px] text-stone-300 font-normal text-center sm:text-left">
           <p className="tracking-wide text-stone-300">
             © {new Date().getFullYear()} <strong className="text-white font-semibold">UNITED INFRACITY PRIVATE LIMITED</strong>. All Rights Reserved.
           </p>
@@ -278,7 +274,7 @@ export default function Footer() {
               <img
                 src="/images/ccwslogo.webp"
                 alt="Code Crafter"
-                className="h-9 sm:h-10 md:h-11 w-auto object-contain inline-block drop-shadow-sm brightness-110"
+                className="h-8 sm:h-9 md:h-10 w-auto object-contain inline-block drop-shadow-sm brightness-110"
               />
             </a>
           </div>
