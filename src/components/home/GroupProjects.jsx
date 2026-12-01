@@ -26,7 +26,7 @@ const projectsData = [
       { label: 'Rooms', value: '192 Luxury Rooms' },
       { label: 'Banqueting', value: '50,000+ Sq. Ft.' },
     ],
-    image: '/images/holiday-inn.webp',
+    image: '/images/holiday-in.webp',
     objectPosition: 'center 40%',
   },
   {

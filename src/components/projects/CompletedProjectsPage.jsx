@@ -68,7 +68,7 @@ export default function CompletedProjectsPage({ onOpenEnquire, onNavigateHome })
         { label: 'Rooms', value: '192 Luxury Rooms' },
         { label: 'Banqueting', value: '50,000+ Sq. Ft.' }
       ],
-      image: '/images/holiday-inn.webp',
+      image: '/images/holii.avif',
       description:
         'A landmark 5-star hospitality development featuring 192 spacious rooms, international fine-dining restaurants, expansive conference venues, and over 50,000 sq. ft. of banquet and lawn space catering to up to 2,000 guests under InterContinental Hotels Group (IHG).'
     },
@@ -176,7 +176,7 @@ export default function CompletedProjectsPage({ onOpenEnquire, onNavigateHome })
          ─────────────────────────────────────────────────────────────────── */}
       <div className="relative w-full h-[260px] sm:h-[340px] md:h-[380px] overflow-hidden bg-stone-950 flex items-center justify-center border-b border-[#C49D55]/30">
         <img
-          src="/images/holiday-inn.webp"
+          src="/images/holiday-in-pool.webp"
           alt="Completed Projects Portfolio Banner"
           className="absolute inset-0 w-full h-full object-cover object-center scale-105"
         />

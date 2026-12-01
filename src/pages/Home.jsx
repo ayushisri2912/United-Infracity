@@ -13,6 +13,8 @@ import AboutAwasthiGroup from '../components/home/AboutAwasthiGroup';
 import GroupProjects from '../components/home/GroupProjects';
 import EnquirySection from '../components/home/EnquirySection';
 import AboutUnitedInfracity from '../components/home/AboutUnitedInfracity';
+import NewsEventsSection from '../components/home/NewsEventsSection';
+import WhyUnitedInfracity from '../components/home/WhyUnitedInfracity';
 
 export default function Home() {
   useEffect(() => {
@@ -52,6 +54,10 @@ export default function Home() {
       <AboutAwasthiGroup/>
   
       <GroupProjects/>
+
+      <NewsEventsSection/>
+
+      <WhyUnitedInfracity/>
 
       <EnquirySection/>
       

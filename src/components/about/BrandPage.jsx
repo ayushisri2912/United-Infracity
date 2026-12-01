@@ -96,7 +96,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       number: '02',
       title: 'Hospitality',
       highlight: 'Holiday Inn under IHG',
-      image: '/images/holiday-inn.webp',
+      image: '/images/holiday-in.webp',
       description:
         'The Group has successfully commissioned Holiday Inn under IHG, featuring 192 luxury rooms and over 50,000 sq. ft. of banquet and lawn space, accommodating up to 2,000 guests. Two more internationally associated hotels are planned by 2029.'
     },
@@ -114,7 +114,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       number: '04',
       title: 'Real Estate & Infrastructure',
       highlight: 'United Orchid Heights',
-      image: '/images/cta.webp',
+      image: '/images/3-starHotel.webp',
       description:
         'Expanding its presence in real estate, the Group is introducing Orchid Heights, a 180-apartment residential project with a vision to develop sustainable and modern communities while maintaining its commitment to quality, integrity and customer satisfaction.'
     }
@@ -463,7 +463,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       <section className="gsap-brand-sec01 py-6 sm:py-7 lg:py-8 bg-[#F8F6F1] border-b border-[#E5E5E5]">
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            
+
             {/* Left Content Column */}
             <div className="lg:col-span-6 space-y-4 sm:space-y-5">
               <div>
@@ -547,7 +547,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
         />
 
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 space-y-7 relative z-10">
-          
+
           {/* Header */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
@@ -706,7 +706,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
          ─────────────────────────────────────────────────────────────────── */}
       <section className="py-12 lg:py-14 bg-white border-b border-[#E5E5E5]">
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 space-y-6">
-          
+
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-3">
             <div>
@@ -732,11 +732,10 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
                   key={panel.id}
                   onClick={() => setActiveIndustryPanel(idx)}
                   onMouseEnter={() => setActiveIndustryPanel(idx)}
-                  className={`group/panel relative overflow-hidden cursor-pointer transition-all duration-700 ease-in-out border ${
-                    isActive
+                  className={`group/panel relative overflow-hidden cursor-pointer transition-all duration-700 ease-in-out border ${isActive
                       ? 'md:flex-[3.2] h-[380px] md:h-[420px] border-[#C5A059] shadow-[0_16px_40px_rgba(197,160,89,0.22)]'
                       : 'md:flex-1 h-[100px] md:h-[420px] border-stone-200/90 hover:border-[#C5A059]/60 opacity-90 hover:opacity-100 shadow-xs'
-                  }`}
+                    }`}
                 >
                   {/* Panel Background Image with Smooth Hover Scale */}
                   <img
@@ -750,9 +749,8 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
 
                   {/* Top Golden Accent Line on Active & Hover */}
                   <div
-                    className={`absolute top-0 left-0 right-0 h-[3px] bg-[#C5A059] transition-all duration-500 ${
-                      isActive ? 'opacity-100 scale-x-100' : 'opacity-0 scale-x-0 group-hover/panel:opacity-80 group-hover/panel:scale-x-100'
-                    }`}
+                    className={`absolute top-0 left-0 right-0 h-[3px] bg-[#C5A059] transition-all duration-500 ${isActive ? 'opacity-100 scale-x-100' : 'opacity-0 scale-x-0 group-hover/panel:opacity-80 group-hover/panel:scale-x-100'
+                      }`}
                   />
 
                   {/* Content Container */}
@@ -799,7 +797,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
          ─────────────────────────────────────────────────────────────────── */}
       <section className="gsap-journey-section py-10 lg:py-12 bg-gradient-to-b from-[#FBF9F6] via-[#FAF8F5] to-white border-b border-[#E5E5E5] relative overflow-hidden">
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 space-y-8 relative z-10">
-          
+
           {/* Center-aligned Header */}
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#C5A059]/10 border border-[#C5A059]/30 text-xs font-semibold tracking-[0.25em] text-[#997B20] uppercase">
@@ -893,7 +891,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
         />
 
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 relative z-10 space-y-6">
-          
+
           {/* Header */}
           <div>
             <span className="text-xs font-semibold tracking-[0.25em] text-[#C5A059] uppercase block">
@@ -907,7 +905,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
 
           {/* Two Equal Columns with Interactive Golden Hover Features */}
           <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#C5A059]/25 border border-[#C5A059]/20 bg-[#161616]">
-            
+
             {/* Partner 01: Architectural Conceptualization */}
             <div className="gsap-partner-col group/partner relative p-6 sm:p-8 space-y-3 cursor-pointer overflow-hidden transition-all duration-500 hover:bg-[#1a1a1a] hover:shadow-[inset_0_0_40px_rgba(197,160,89,0.06)]">
               {/* Top Animated Gold Accent Line */}
@@ -990,16 +988,24 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
          ─────────────────────────────────────────────────────────────────── */}
       <section className="gsap-orchid-section py-10 lg:py-12 bg-[#F8F6F1] border-b border-[#E5E5E5] relative overflow-hidden">
         <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 space-y-6 lg:space-y-7 relative z-10">
-          
+
+          {/* Section Heading: Top Center */}
           {/* Section Heading: Top Center */}
           <div className="gsap-orchid-header text-center max-w-2xl mx-auto space-y-1.5">
             <span className="text-xs font-semibold tracking-[0.25em] text-[#C49D55] uppercase block">
               OUR FLAGSHIP DEVELOPMENT
             </span>
+
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[40px] font-normal text-[#141414] leading-tight">
               United Orchid Heights
             </h2>
+
             <div className="w-12 h-[2px] bg-[#C49D55] mx-auto mt-2" />
+
+            {/* Project Subtitle */}
+            <p className="text-xs sm:text-sm lg:text-[15px] text-[#65605A] font-normal leading-relaxed pt-2">
+              A Signature Development by United Infracity Private Limited
+            </p>
           </div>
 
           {/* Interactive Tab Navigation: 3 Equal-width horizontal tabs */}
@@ -1011,11 +1017,10 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
                   key={idx}
                   type="button"
                   onClick={() => handleTabChange(idx)}
-                  className={`relative py-3 sm:py-3.5 px-2 sm:px-4 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 cursor-pointer text-center select-none ${
-                    isActive
+                  className={`relative py-3 sm:py-3.5 px-2 sm:px-4 text-xs sm:text-[13px] font-semibold tracking-wider uppercase transition-all duration-300 cursor-pointer text-center select-none ${isActive
                       ? 'bg-[#141414] text-[#C49D55]'
                       : 'bg-white hover:bg-[#FAF8F5] text-[#141414]'
-                  } ${idx > 0 ? 'border-l border-[#C49D55]/30' : ''}`}
+                    } ${idx > 0 ? 'border-l border-[#C49D55]/30' : ''}`}
                 >
                   <span>{tab.label}</span>
                   {isActive && (
@@ -1028,7 +1033,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
 
           {/* Main Showcase Layout: Two-Column (58% Image / 42% Content) */}
           <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12 pt-2 min-h-[350px] sm:min-h-[380px]">
-            
+
             {/* Left Image Column: 58% Width on Desktop */}
             <div className="w-full lg:w-[58%] shrink-0">
               <div className="relative h-[320px] sm:h-[350px] lg:h-[380px] w-full overflow-hidden border border-[#C49D55]/30 bg-white">
@@ -1036,9 +1041,8 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
                   ref={showcaseImgRef}
                   src={orchidTabs[activeOrchidTab].image}
                   alt={orchidTabs[activeOrchidTab].alt}
-                  className={`gsap-orchid-showcase-img w-full h-full ${orchidTabs[activeOrchidTab].fit} ${
-                    orchidTabs[activeOrchidTab].fit === 'object-contain' ? 'p-3 bg-[#FAF8F5]' : ''
-                  }`}
+                  className={`gsap-orchid-showcase-img w-full h-full ${orchidTabs[activeOrchidTab].fit} ${orchidTabs[activeOrchidTab].fit === 'object-contain' ? 'p-3 bg-[#FAF8F5]' : ''
+                    }`}
                 />
               </div>
             </div>

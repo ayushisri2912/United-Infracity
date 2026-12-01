@@ -50,7 +50,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       category: 'COMPLETED PROJECT',
       vertical: 'Luxury Hospitality',
       badge: '5-Star IHG Brand',
-      image: '/images/holiday-inn.webp',
+      image: '/images/holiday-in.webp',
       route: '/projects/completed',
       summary: 'Premier 5-star international hotel featuring 192 luxury rooms and 50,000+ sq. ft. banqueting.',
       specs: [

@@ -220,13 +220,13 @@ export default function OngoingResidentialPage({ onOpenEnquire, onNavigateHome }
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto space-y-3 animate-in fade-in duration-700">
           <span className="text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#C49D55] uppercase block">
-            OFFICIAL PROJECT PORTFOLIO
+            UNITED INFRACITY PROJECT PORTFOLIO
           </span>
           <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-2xl">
-            ONGOING RESIDENTIAL
+            ONGOING RESIDENTIAL 
           </h1>
           <p className="text-[#C49D55] text-xs sm:text-sm font-medium tracking-widest uppercase mt-1">
-            United Orchid Heights & Luxury Living
+            Creating Exceptional Spaces for Modern Living
           </p>
           <div className="w-20 h-[2px] bg-gradient-to-r from-transparent via-[#C49D55] to-transparent mx-auto rounded-full mt-2" />
         </div>
