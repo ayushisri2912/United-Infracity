@@ -27,7 +27,7 @@ export default function LifestyleExperiences() {
       category: 'Joyful Childhood',
       title: 'Play, Explore & Grow',
       desc: 'Spaces for little moments of joy.',
-      image: '/images/download2.webp',
+      image: '/images/kids play.webp',
       alt: "Play, Explore & Grow - Kids' Park",
       objectPosition: 'center 75%',
       isFeatured: true,

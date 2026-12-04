@@ -142,7 +142,7 @@ export default function HeroSection() {
               >
                 <img
                   ref={imageRef}
-                  src="/images/about1.webp"
+                  src="/images/nf5.1.webp"
                   alt="United Orchid Heights - 15-Storey Luxury Residential Tower"
                   className="w-full h-full object-cover rounded-none block will-change-transform"
                   loading="lazy"

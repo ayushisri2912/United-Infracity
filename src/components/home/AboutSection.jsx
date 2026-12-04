@@ -29,7 +29,7 @@ export default function AboutSection() {
       number: '01',
       title: 'Space & Natural Light',
       desc: 'Bright, cross-ventilated residences with spacious balconies.',
-      image: '/images/living-room.webp',
+      image: '/images/dwg 2.webp',
       alt: 'Spacious luxury living room with natural sunlight - United Orchid Heights'
     },
     {
@@ -37,7 +37,7 @@ export default function AboutSection() {
       number: '02',
       title: 'Shared Moments & Gatherings',
       desc: 'Thoughtfully designed spaces for celebrations and togetherness.',
-      image: '/images/download4.webp',
+      image: '/images/banqqu2.webp',
       alt: 'Grand banquet hall and community celebration venue - United Orchid Heights'
     },
     {
@@ -45,7 +45,7 @@ export default function AboutSection() {
       number: '03',
       title: 'Active Living & Wellness',
       desc: 'Dedicated spaces for fitness, recreation and relaxation.',
-      image: '/images/pool-img.webp',
+      image: '/images/pool 2.webp',
       alt: 'Luxury swimming pool and active wellness area - United Orchid Heights'
     },
     {
@@ -53,7 +53,7 @@ export default function AboutSection() {
       number: '04',
       title: 'Gated Security & Smart Living',
       desc: 'Secure living with modern safety and convenience features.',
-      image: '/images/peace-img.webp',
+      image: '/images/neo c.webp',
       alt: 'Residential gated entrance with modern 24x7 security - United Orchid Heights'
     }
   ], []);
@@ -112,7 +112,7 @@ export default function AboutSection() {
       id: 'kids-park',
       number: '01',
       name: "Kids' Park",
-      image: '/images/kids-park.webp',
+      image: '/images/CHILD.webp',
       alt: "Kids' Park - United Orchid Heights"
     },
     {
@@ -126,7 +126,7 @@ export default function AboutSection() {
       id: 'swimming-pool',
       number: '03',
       name: 'Swimming Pool',
-      image: '/images/swimming-pool.webp',
+      image: '/images/pool.1.webp',
       alt: 'Swimming Pool - United Orchid Heights'
     },
     {
@@ -168,7 +168,7 @@ export default function AboutSection() {
       id: 'banquet-hall',
       number: '09',
       name: 'Banquet Hall',
-      image: '/images/banquet-hall.webp',
+      image: '/images/banqqu2.webp',
       alt: 'Banquet Hall - United Orchid Heights'
     }
   ], []);

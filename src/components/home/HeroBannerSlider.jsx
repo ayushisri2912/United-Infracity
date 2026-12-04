@@ -23,86 +23,73 @@ export default function HeroBannerSlider() {
   // };
 
   return (
-    <section className="relative w-full h-[calc(100vh-80px)] sm:h-[calc(100vh-88px)] min-h-[600px] sm:min-h-[650px] lg:min-h-[720px] overflow-hidden bg-[#F8F5F0] flex flex-col justify-between selection:bg-[#D4AF37] selection:text-white">
-      {/* Full Screen Background Image */}
+    <section className="relative w-full h-[540px] sm:h-[620px] md:h-[680px] lg:h-[calc(100vh-80px)] lg:min-h-[600px] lg:max-h-[960px] overflow-hidden bg-[#0B0B0B] flex items-center selection:bg-[#D4B675] selection:text-[#111111]">
+      {/* Full Screen Architectural Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/herosec-full.webp"
+          src="/images/ff.webp"
           alt="United Orchid Heights"
-          className="w-full h-full object-cover object-[78%_center] sm:object-[center_right] md:object-center select-none filter contrast-[1.03] brightness-[0.97]"
+          fetchPriority="high"
+          className="w-full h-full object-cover object-[56%_45%] sm:object-[56%_44%] lg:object-[center_44%] select-none"
         />
-        {/* Reduced left-side brightness: subtle warm wash instead of milky white overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#FAF6F0]/60 via-[#FAF6F0]/25 via-45% to-transparent pointer-events-none" />
-        {/* Subtle architectural base shadow grounding the towers and greenery */}
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#1F1B17]/15 to-transparent pointer-events-none" />
+        {/* Smooth Black-to-Transparent Gradient (Left to Right) for Legibility While Keeping Building Clear */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 pointer-events-none bg-[linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.72)_38%,rgba(10,10,10,0.36)_68%,rgba(10,10,10,0.08)_88%,rgba(10,10,10,0)_100%)] md:bg-[linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.70)_20%,rgba(10,10,10,0.38)_38%,rgba(10,10,10,0.10)_54%,rgba(10,10,10,0)_66%)]"
+        />
       </div>
 
-      {/* Main Content Area */}
-      <div className="relative z-10 max-w-[1550px] w-full mx-auto h-full px-4 sm:px-8 lg:px-14 flex flex-col justify-center pb-10 sm:pb-16 lg:pb-20">
-        <div className="max-w-2xl xl:max-w-3xl space-y-4 sm:space-y-5 lg:space-y-5">
-          
-          {/* Top Tagline with Decorative Lines */}
+      {/* Left-Aligned Hero Content */}
+      <div className="relative z-10 max-w-[1550px] w-full mx-auto px-5 sm:px-8 lg:px-14">
+        <div className="max-w-xl lg:max-w-2xl space-y-4 sm:space-y-5 text-left">
+          {/* Small Upper Heading with Decorative Gold Lines */}
           <div className="flex items-center gap-3">
-            <span className="w-8 sm:w-12 h-[1.5px] bg-[#B0894C]" />
-            <span className="text-[#A07D3E] text-xs sm:text-[13px] tracking-[0.25em] uppercase font-semibold">
+            <span className="w-7 sm:w-10 h-[1px] bg-[#D4B675]/80 shrink-0" />
+            <span className="text-[#D4B675] text-[11px] sm:text-xs tracking-[0.26em] uppercase font-medium">
               LUXURY LIVING IN LUCKNOW
             </span>
-            <span className="w-8 sm:w-12 h-[1.5px] bg-[#B0894C]" />
+            <span className="w-7 sm:w-10 h-[1px] bg-[#D4B675]/80 shrink-0" />
           </div>
 
-          {/* Main Title */}
-          <h1 className="font-serif text-[#1F1B17] text-4xl sm:text-5xl md:text-6xl lg:text-[70px] xl:text-[76px] font-normal leading-[1.06] tracking-tight drop-shadow-[0_1px_1px_rgba(255,255,255,0.7)]">
-            UNITED<br />ORCHID HEIGHTS
+          {/* Main Heading: Two Balanced Lines */}
+          <h1 className="font-serif text-white text-[36px] sm:text-[46px] md:text-[52px] lg:text-[58px] xl:text-[64px] font-normal leading-[1.08] tracking-[-0.01em]">
+            <span className="block">United</span>
+            <span className="block whitespace-nowrap">Orchid Heights</span>
           </h1>
 
-          {/* Subtitle */}
-          <p className="font-serif italic text-lg sm:text-2xl lg:text-[27px] text-[#3D332A] font-normal leading-relaxed drop-shadow-[0_1px_1px_rgba(255,255,255,0.6)]">
+          {/* Italic Subheading */}
+          <p className="font-serif italic text-lg sm:text-xl md:text-2xl lg:text-[26px] text-[#D4B675] font-normal leading-snug">
             The Finest Expression of Modern Living
           </p>
 
-          {/* Location Pin */}
-          <div className="flex items-center gap-2.5 text-[#2A241F] text-sm sm:text-base font-medium">
-            <MapPin className="w-4 h-4 sm:w-5 sm:h-5 text-[#2A241F] fill-[#2A241F] shrink-0" />
+          {/* Location */}
+          <div className="flex items-center gap-2.5 text-[#D4D4D4] text-sm sm:text-[15px] font-normal tracking-wide pt-0.5">
+            <MapPin className="w-4 h-4 text-[#D4B675] shrink-0" strokeWidth={1.75} />
             <span>Vrindavan Yojna Phase 1, Lucknow</span>
           </div>
 
-          {/* Single Action Button: Explore Now */}
-          <div className="pt-2 sm:pt-4">
+          {/* Redesigned CTA: Transparent with Thin Golden Border & Sweep Hover */}
+          <div className="pt-2 sm:pt-3">
             <button
               onClick={handleExplore}
-              className="inline-flex items-center gap-3 bg-gradient-to-r from-[#BA8748] to-[#9C6D34] hover:from-[#A37438] hover:to-[#8B5F2A] active:scale-[0.98] text-white font-medium px-8 sm:px-9 py-3.5 sm:py-4 text-sm sm:text-base rounded-xl shadow-[0_8px_25px_rgba(186,135,72,0.32)] hover:shadow-[0_12px_30px_rgba(186,135,72,0.42)] transition-all duration-300 hover:scale-[1.02] cursor-pointer group border border-[#D9B472]/30"
+              className="group relative inline-flex items-center gap-3.5 overflow-hidden bg-transparent border border-[#D4B675]/85 hover:border-[#D4B675] active:scale-[0.98] text-white hover:text-[#111111] px-7 sm:px-8 py-3.5 text-xs sm:text-[13px] font-medium uppercase tracking-[0.18em] rounded-none transition-colors duration-500 ease-out cursor-pointer motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4B675] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0B0B]"
             >
-              <span className="tracking-wide">Explore Now</span>
-              <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1" />
+              <span
+                aria-hidden="true"
+                className="absolute inset-0 bg-[#D4B675] -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none"
+              />
+              <span className="relative z-10">Explore Now</span>
+              <ArrowRight className="relative z-10 w-4 h-4 text-[#D4B675] group-hover:text-[#111111] transition-all duration-300 group-hover:translate-x-1 motion-reduce:transition-none" />
             </button>
           </div>
-
         </div>
       </div>
 
-     
-
-      {/* Elegant Curved Bottom Divider */}
-      <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none z-10 pointer-events-none">
-        <svg
-          viewBox="0 0 1440 48"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          className="w-full h-6 sm:h-9 lg:h-12 block"
-          preserveAspectRatio="none"
-        >
-          <path
-            d="M0,28 C360,50 800,0 1140,25 C1280,35 1380,18 1440,24 L1440,48 L0,48 Z"
-            fill="#FDFBF7"
-          />
-          <path
-            d="M0,28 C360,50 800,0 1140,25 C1280,35 1380,18 1440,24"
-            stroke="#D4AF37"
-            strokeWidth="1.2"
-            strokeOpacity="0.35"
-          />
-        </svg>
-      </div>
+      {/* Subtle Bottom Hairline Accent */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-[#D4B675]/40 via-[#D4B675]/20 to-transparent z-10 pointer-events-none"
+      />
     </section>
   );
 }

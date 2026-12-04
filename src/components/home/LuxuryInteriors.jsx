@@ -16,7 +16,7 @@ const rooms = [
     title: 'Living Room',
     heading: 'Comfort, Beautifully Considered',
     description: 'Warm, elegant interiors designed for everyday living and memorable moments.',
-    image: '/assets/interiors/living-room.webp',
+    image: '/assets/interiors/bed22.webp',
     caption: 'Expansive Living Room with Natural Daylight'
   },
   {
@@ -26,7 +26,7 @@ const rooms = [
     title: 'Dining Room',
     heading: 'Spaces to Connect',
     description: 'An elegant setting for shared meals and memorable conversations.',
-    image: '/assets/interiors/dining-room.webp',
+    image: '/assets/interiors/din2.webp',
     caption: 'Refined Dining Setting for Memorable Gatherings'
   },
   {
@@ -36,7 +36,7 @@ const rooms = [
     title: 'Bedroom',
     heading: 'A Retreat of Your Own',
     description: 'Warm tones and refined details create a serene personal space.',
-    image: '/assets/interiors/bedroom.webp',
+    image: '/assets/interiors/bed11.webp',
     caption: 'Serene Sanctuary Crafted with Warm Textures'
   },
   {
@@ -46,7 +46,7 @@ const rooms = [
     title: 'Kitchen',
     heading: 'A Kitchen Made for Everyday Moments',
     description: 'Thoughtful details and warm finishes make every day feel special.',
-    image: '/assets/interiors/kitchen.webp',
+    image: '/assets/interiors/kit.webp',
     caption: 'Thoughtful Layout & Warm Architectural Finishes'
   }
 ];
