@@ -1,5 +1,5 @@
 import React, { lazy, Suspense } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import MainLayout from '../layouts/MainLayout';
 import Loader from '../components/common/Loader';
 
@@ -33,6 +33,8 @@ export default function AppRoutes() {
           <Route path="projects/residential" element={<ResidentialProjects />} />
           <Route path="projects/commercial" element={<CommercialProjects />} />
           <Route path="projects/township" element={<TownshipProjects />} />
+          <Route path="projects/united-township" element={<Navigate to="/projects/township" replace />} />
+          <Route path="united-township" element={<Navigate to="/projects/township" replace />} />
           <Route path="projects/completed" element={<CompletedProjects />} />
           <Route path="projects/government" element={<GovernmentProjects />} />
           <Route path="testimonials" element={<Testimonials />} />

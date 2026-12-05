@@ -33,7 +33,7 @@ export default function ContactInfoSection() {
     {
       icon: Phone,
       title: 'Official Helpline',
-      lines: ['+91 6391579595'],
+      lines: ['+91 9513686006'],
       isPhone: true
     },
     {

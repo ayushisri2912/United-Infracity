@@ -432,7 +432,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
          ─────────────────────────────────────────────────────────────────── */}
       <div className="relative w-full h-[260px] sm:h-[340px] md:h-[380px] overflow-hidden bg-stone-950 flex items-center justify-center border-b border-[#C5A059]/30">
         <img
-          src="/images/brand-story.webp"
+          src="/images/pool.webp"
           alt="United Infracity Brand Profile Banner"
           className="absolute inset-0 w-full h-full object-cover object-center scale-105"
         />

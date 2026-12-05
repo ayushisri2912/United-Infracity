@@ -190,21 +190,28 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
          ───────────────────────────────────────────────────────────── */}
       <div className="relative w-full h-[260px] sm:h-[340px] md:h-[380px] overflow-hidden bg-stone-950 flex items-center justify-center border-b border-[#C5A059]/30">
         <img
-          src="/images/mentor.webp"
+          src="/images/kk (4).webp"
           alt="United Infracity Our Mentor Header"
           className="absolute inset-0 w-full h-full object-cover object-center scale-105"
         />
         
-        {/* Reduced darkness overlays matching Brand page so the background image is clearly visible */}
-        <div className="absolute inset-0 bg-black/25" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-black/35" />
+        {/* Balanced center-focused scrim so text reads clearly while keeping architecture visible */}
+        <div className="absolute inset-0 bg-black/20" />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 68% 72% at 50% 50%, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.34) 55%, rgba(0,0,0,0.14) 100%)'
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/25" />
 
         {/* Centered Overlay Content */}
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto space-y-3 animate-in fade-in duration-700">
-          <span className="text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#C5A059] uppercase block">
+          <span className="text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#D8B66D] uppercase block drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
             Founder &amp; Guidance Desk
           </span>
-          <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-2xl">
+          <h1 className="font-serif text-4xl sm:text-5xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-[0_4px_16px_rgba(0,0,0,0.75)]">
             OUR MENTOR
           </h1>
 

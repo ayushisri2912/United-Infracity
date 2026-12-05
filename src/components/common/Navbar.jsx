@@ -42,15 +42,12 @@ export default function Navbar() {
       ]
     },
     {
-      name: 'Projects',
-      path: '/projects/residential',
+      name: 'United Orchid Heights',
+      path: null,
       dropdownOnly: true,
       submenu: [
-        { name: 'Ongoing Residential', path: '/projects/residential', filter: 'Residential' },
-        { name: 'Ongoing Commercial', path: '/projects/commercial', filter: 'Commercial' },
         { name: 'United Township', path: '/projects/township', filter: 'Township' },
-        { name: 'Completed Projects', path: '/projects/completed', filter: 'Completed' },
-        { name: 'Government Projects', path: '/projects/government', filter: 'Government' }
+        { name: 'Completed Projects', path: '/projects/completed', filter: 'Completed' }
       ]
     },
     { name: 'Testimonials', path: '/testimonials' },
@@ -135,7 +132,7 @@ export default function Navbar() {
           </div>
 
           {/* Center: Desktop Nav Items with Architectural Typography & Smooth Left-to-Right Golden Underline */}
-          <div className="hidden lg:flex items-stretch justify-center h-full gap-6 xl:gap-8 2xl:gap-9">
+          <div className="hidden lg:flex items-stretch justify-center h-full gap-5 xl:gap-7 2xl:gap-8">
             {menuStructure.map((item) => {
               const isActive =
                 location.pathname === item.path ||

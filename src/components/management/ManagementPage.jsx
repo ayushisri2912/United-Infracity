@@ -215,21 +215,28 @@ export default function ManagementPage({ onOpenEnquire, onNavigateHome }) {
          ─────────────────────────────────────────────────────────────────── */}
       <div className="relative w-full h-[260px] sm:h-[340px] md:h-[380px] overflow-hidden bg-stone-950 flex items-center justify-center border-b border-[#C49D55]/30">
         <img
-          src="/images/managements.webp"
+          src="/images/entff.webp"
           alt="United Infracity Management Team Header"
           className="gsap-mgmt-hero-img absolute inset-0 w-full h-full object-cover object-center brightness-110"
         />
 
-        {/* Subtle dark overlays for text readability without over-darkening */}
+        {/* Balanced center-focused scrim so text reads clearly while keeping architecture visible */}
         <div className="absolute inset-0 bg-black/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-black/30" />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 68% 72% at 50% 50%, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.34) 55%, rgba(0,0,0,0.14) 100%)'
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/25" />
 
         {/* Centered Overlay Content */}
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto space-y-2.5">
-          <span className="gsap-mgmt-hero-eyebrow text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#C49D55] uppercase block">
+          <span className="gsap-mgmt-hero-eyebrow text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#D8B66D] uppercase block drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]">
             OUR LEADERSHIP
           </span>
-          <h1 className="gsap-mgmt-hero-title font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-2xl">
+          <h1 className="gsap-mgmt-hero-title font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-[0.15em] text-white uppercase drop-shadow-[0_4px_16px_rgba(0,0,0,0.75)]">
             MANAGEMENT
           </h1>
 
@@ -287,42 +294,42 @@ export default function ManagementPage({ onOpenEnquire, onNavigateHome }) {
                 </div>
 
                 {/* Director Information (Right Column) */}
-                <div className={`gsap-director-info-${idx} flex-1 flex flex-col justify-between py-1 space-y-4 relative z-10`}>
+                <div className={`gsap-director-info-${idx} flex-1 flex flex-col justify-start py-1 space-y-6 relative z-10`}>
                   <div>
                     {/* Large Golden Numbering: 01 / 02 */}
-                    <span className={`gsap-director-num-${idx} font-serif text-3xl sm:text-4xl font-normal text-[#C49D55] block leading-none transition-transform duration-300 group-hover/card:translate-x-1`}>
+                    <span className={`gsap-director-num-${idx} font-serif text-4xl sm:text-[42px] font-normal text-[#C49D55] block leading-none transition-transform duration-300 group-hover/card:translate-x-1`}>
                       {director.id}
                     </span>
 
                     {/* Thin Golden Divider */}
-                    <div className={`gsap-director-divider-${idx} w-14 h-[2px] bg-gradient-to-r from-[#C49D55] to-[#E2C792] my-3`} />
+                    <div className={`gsap-director-divider-${idx} w-14 h-[2px] bg-gradient-to-r from-[#C49D55] to-[#E2C792] my-3.5`} />
 
                     {/* Director Name */}
-                    <h3 className="font-serif text-2xl sm:text-[27px] font-normal text-[#141414] group-hover/card:text-[#997B20] transition-colors duration-300 leading-tight">
+                    <h3 className="font-serif text-2xl sm:text-[30px] font-normal text-[#141414] group-hover/card:text-[#997B20] transition-colors duration-300 leading-tight">
                       {director.name}
                     </h3>
 
                     {/* Designation */}
-                    <p className="text-xs font-semibold tracking-wider uppercase text-[#C49D55] mt-1.5">
+                    <p className="text-xs sm:text-[13px] font-semibold tracking-wider uppercase text-[#C49D55] mt-2">
                       {director.designation}
                     </p>
 
                     {/* Qualification */}
-                    <p className="text-xs sm:text-[13.5px] text-[#65605A] mt-2 font-medium">
+                    <p className="text-[13.5px] sm:text-[15px] text-[#65605A] mt-3 font-medium leading-relaxed">
                       <span className="text-[#141414] font-semibold">Qualification:</span>{' '}
                       {director.qualification}
                     </p>
                   </div>
 
                   {/* Key Portfolio Responsibilities */}
-                  <div className="pt-3.5 border-t border-[#C49D55]/25 space-y-2.5">
-                    <span className="text-[11.5px] font-semibold uppercase tracking-wider text-[#141414] block">
+                  <div className="pt-5 border-t border-[#C49D55]/25 space-y-3">
+                    <span className="text-xs sm:text-[13px] font-semibold uppercase tracking-wider text-[#141414] block">
                       Key Responsibilities:
                     </span>
-                    <div className="space-y-2">
+                    <div className="space-y-2.5">
                       {director.responsibilities.map((resp, rIdx) => (
-                        <div key={rIdx} className="flex items-center gap-2.5 text-xs sm:text-[13px] text-[#65605A]">
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#C49D55] shrink-0 group-hover/card:scale-125 transition-transform duration-300" />
+                        <div key={rIdx} className="flex items-center gap-3 text-[13.5px] sm:text-[15px] text-[#65605A] leading-relaxed">
+                          <span className="w-2 h-2 rounded-full bg-[#C49D55] shrink-0 group-hover/card:scale-125 transition-transform duration-300" />
                           <span className="group-hover/card:text-[#141414] transition-colors duration-300">{resp}</span>
                         </div>
                       ))}
