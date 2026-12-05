@@ -96,7 +96,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       number: '02',
       title: 'Hospitality',
       highlight: 'Holiday Inn under IHG',
-      image: '/images/holiday-in.webp',
+      image: '/images/image (2).webp',
       description:
         'The Group has successfully commissioned Holiday Inn under IHG, featuring 192 luxury rooms and over 50,000 sq. ft. of banquet and lawn space, accommodating up to 2,000 guests. Two more internationally associated hotels are planned by 2029.'
     },
@@ -105,7 +105,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       number: '03',
       title: 'Education',
       highlight: 'Seth M. R. Jaipuria School',
-      image: '/images/jaipuria-school.webp',
+      image: '/images/image (4).webp',
       description:
         'The Group operates Seth M. R. Jaipuria School, Kanpur Road Campus, Lucknow, a CBSE-affiliated K–12 institution with infrastructure spread across 7+ acres.'
     },
@@ -114,7 +114,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       number: '04',
       title: 'Real Estate & Infrastructure',
       highlight: 'United Orchid Heights',
-      image: '/images/3-starHotel.webp',
+      image: '/images/bird eyee (1).webp',
       description:
         'Expanding its presence in real estate, the Group is introducing Orchid Heights, a 180-apartment residential project with a vision to develop sustainable and modern communities while maintaining its commitment to quality, integrity and customer satisfaction.'
     }
@@ -150,7 +150,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       num: '01',
       label: '01 — Overview',
       title: 'Designed for Elevated Living',
-      image: '/images/real-state.webp',
+      image: '/images/ff1 (7).webp',
       alt: 'United Orchid Heights Exterior',
       fit: 'object-cover'
     },
@@ -158,7 +158,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
       num: '02',
       label: '02 — Amenities',
       title: 'Experience a Refined Lifestyle',
-      image: '/images/active-living-wellness.webp',
+      image: '/images/poolop2 (3).webp',
       alt: 'United Orchid Heights Amenities',
       fit: 'object-cover'
     },
@@ -503,7 +503,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
             <div className="lg:col-span-6 gsap-sec01-img-wrap">
               <div className="relative h-[380px] sm:h-[420px] lg:h-[450px] w-full overflow-hidden bg-stone-900 border border-[#C5A059]/30 shadow-xl">
                 <img
-                  src="/images/brand-img.webp"
+                  src="/images/night1.webp"
                   alt="The Spirit of United Infracity"
                   className="gsap-sec01-img w-full h-full object-cover object-center"
                 />

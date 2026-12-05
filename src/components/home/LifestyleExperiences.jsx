@@ -37,7 +37,7 @@ export default function LifestyleExperiences() {
       category: 'Active Living',
       title: 'Fitness & Wellness',
       desc: 'Make wellness a part of every day.',
-      image: '/images/download3.webp',
+      image: '/images/image.webp',
       alt: 'Fitness & Wellness - Modern Gymnasium',
       objectPosition: 'center 70%',
       isFeatured: false,

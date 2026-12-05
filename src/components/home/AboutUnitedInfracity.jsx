@@ -3,7 +3,7 @@ import { CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import aboutImage from "/images/united-about.webp";
+import aboutImage from "/images/bird eye.webp";
 
 gsap.registerPlugin(ScrollTrigger);
 

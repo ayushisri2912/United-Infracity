@@ -26,7 +26,7 @@ const projectsData = [
       { label: 'Rooms', value: '192 Luxury Rooms' },
       { label: 'Banqueting', value: '50,000+ Sq. Ft.' },
     ],
-    image: '/images/holiday-in.webp',
+    image: '/images/image (2).webp',
     objectPosition: 'center 40%',
   },
   {
@@ -44,7 +44,7 @@ const projectsData = [
       { label: 'Affiliation', value: 'CBSE K–12' },
       { label: 'Facility', value: 'State-of-the-Art' },
     ],
-    image: '/images/jaipuria-school.webp',
+    image: '/images/image (4).webp',
     objectPosition: 'center center',
   },
   {
@@ -62,7 +62,7 @@ const projectsData = [
       { label: 'Timeline', value: 'By 2029' },
       { label: 'Standard', value: 'International' },
     ],
-    image: '/images/ongoing-five-star-hotel.webp',
+    image: '/images/image (1).webp',
     objectPosition: 'center 35%',
   },
   {
@@ -80,7 +80,7 @@ const projectsData = [
       { label: 'Type', value: 'Business & Leisure' },
       { label: 'Location', value: 'Prime Lucknow' },
     ],
-    image: '/images/ongoing-three-star-hotel.webp',
+    image: '/images/image (3).webp',
     objectPosition: 'center center',
   },
 ];

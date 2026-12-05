@@ -208,7 +208,7 @@ export default function SwimmingPool() {
         {/* HTML5 Video Element with Native Poster Fallback */}
         <video
           ref={videoRef}
-          src="/videos/swimming-pool.mp4"
+          src="/videos/Orchid Walkthrough 2026.mp4"
           poster="/images/pool-img.webp"
           autoPlay
           muted

@@ -126,7 +126,7 @@ export default function SecureLiving() {
               >
                 <img
                   ref={imgRef}
-                  src="/images/final9 (2).webp"
+                  src="/images/ff1 (13).webp"
                   alt="A gated entrance for a reassuring welcome home - United Orchid Heights"
                   className="w-full h-auto object-cover rounded-none block will-change-transform"
                   loading="lazy"

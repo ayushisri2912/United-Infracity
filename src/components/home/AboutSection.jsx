@@ -53,7 +53,7 @@ export default function AboutSection() {
       number: '04',
       title: 'Gated Security & Smart Living',
       desc: 'Secure living with modern safety and convenience features.',
-      image: '/images/neo c.webp',
+      image: '/images/gate.webp',
       alt: 'Residential gated entrance with modern 24x7 security - United Orchid Heights'
     }
   ], []);
@@ -133,7 +133,7 @@ export default function AboutSection() {
       id: 'car-parking',
       number: '04',
       name: 'Car Parking',
-      image: '/images/car-parking.webp',
+      image: '/images/final9 (2).webp',
       alt: 'Car Parking - United Orchid Heights'
     },
     {
@@ -147,7 +147,7 @@ export default function AboutSection() {
       id: 'modern-gymnasium',
       number: '06',
       name: 'Modern Gymnasium',
-      image: '/images/modern-gymnasium.webp',
+      image: '/images/image.webp',
       alt: 'Modern Gymnasium - United Orchid Heights'
     },
     {

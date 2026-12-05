@@ -35,7 +35,7 @@ export default function HeroBannerSlider() {
         {/* Smooth Black-to-Transparent Gradient (Left to Right) for Legibility While Keeping Building Clear */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 pointer-events-none bg-[linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.72)_38%,rgba(10,10,10,0.36)_68%,rgba(10,10,10,0.08)_88%,rgba(10,10,10,0)_100%)] md:bg-[linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.70)_20%,rgba(10,10,10,0.38)_38%,rgba(10,10,10,0.10)_54%,rgba(10,10,10,0)_66%)]"
+          className="absolute inset-0 pointer-events-none [background-image:linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.72)_38%,rgba(10,10,10,0.36)_68%,rgba(10,10,10,0.08)_88%,rgba(10,10,10,0)_100%)] md:[background-image:linear-gradient(90deg,rgba(10,10,10,0.88)_0%,rgba(10,10,10,0.70)_20%,rgba(10,10,10,0.38)_38%,rgba(10,10,10,0.10)_54%,rgba(10,10,10,0)_66%)]"
         />
       </div>
 
