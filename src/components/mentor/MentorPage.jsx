@@ -50,7 +50,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       category: 'COMPLETED PROJECT',
       vertical: 'Luxury Hospitality',
       badge: '5-Star IHG Brand',
-      image: '/images/holiday-in.webp',
+      image: '/images/image (2).webp',
       route: '/projects/completed',
       summary: 'Premier 5-star international hotel featuring 192 luxury rooms and 50,000+ sq. ft. banqueting.',
       specs: [
@@ -65,7 +65,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       category: 'COMPLETED PROJECT',
       vertical: 'K-12 Education',
       badge: 'Kanpur Road Campus',
-      image: '/images/jaipuria-school.webp',
+      image: '/images/image (4).webp',
       route: '/projects/completed',
       summary: 'Premier CBSE K–12 institution spread across 7+ acres with modern academic and sports infrastructure.',
       specs: [
@@ -80,7 +80,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       category: 'ONGOING PROJECT',
       vertical: 'Hospitality',
       badge: 'By 2029 Delivery',
-      image: '/images/ongoing-five-star-hotel.webp',
+      image: '/images/image (1).webp',
       route: '/projects/commercial',
       summary: 'Upcoming 5-star landmark development designed to international hospitality standards.',
       specs: [
@@ -95,7 +95,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       category: 'FLAGSHIP RESIDENTIAL',
       vertical: 'Real Estate',
       badge: '180 Luxury Units',
-      image: '/images/cta.webp',
+      image: '/images/ff.webp',
       route: '/projects/residential',
       summary: '180 luxury apartments in Vrindavan Yojana with private balconies and full UP-RERA compliance.',
       specs: [

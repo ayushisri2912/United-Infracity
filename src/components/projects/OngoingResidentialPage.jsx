@@ -46,8 +46,8 @@ export default function OngoingResidentialPage({ onOpenEnquire, onNavigateHome }
     configs: '2 BHK, 3 BHK & 3 BHK + Study',
     possession: 'Projected FY 2031-32 (June 31)',
     price: 'On Request / RERA Registered',
-    image: '/images/herosec-full.webp',
-    showcaseImage: '/images/cta.webp',
+    image: '/images/ff.webp',
+    showcaseImage: '/images/ff.webp',
     architect: 'The Architect Studio - ABHIKARM',
     structural: 'M/s SBC Structures',
     compliance: '100% RERA & UP Awas Evam Vikas Parishad Compliant',
@@ -209,7 +209,7 @@ export default function OngoingResidentialPage({ onOpenEnquire, onNavigateHome }
          ─────────────────────────────────────────────────────────────────── */}
       <div className="relative w-full h-[260px] sm:h-[340px] md:h-[380px] overflow-hidden bg-stone-950 flex items-center justify-center border-b border-[#C49D55]/30">
         <img
-          src="/images/herosec-full.webp"
+          src="/images/ff1 (1).webp"
           alt="Ongoing Residential Banner"
           className="absolute inset-0 w-full h-full object-cover object-center scale-105"
         />
