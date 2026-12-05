@@ -89,7 +89,7 @@ const AboutUnitedInfracity = () => {
             ref={sectionRef}
             className="relative bg-white py-12 md:py-14 lg:py-16 border-b border-[#E5E5E5] overflow-hidden"
         >
-            <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-14">
+            <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-14">
 

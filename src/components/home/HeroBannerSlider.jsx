@@ -39,8 +39,8 @@ export default function HeroBannerSlider() {
         />
       </div>
 
-      {/* Left-Aligned Hero Content */}
-      <div className="relative z-10 w-full px-6 sm:px-10 md:px-12 lg:px-[6.5%]">
+      {/* Left-Aligned Hero Content (aligned to Navbar container width) */}
+      <div className="relative z-10 max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
         <div className="w-full max-w-[94%] sm:max-w-[82%] md:max-w-[62%] lg:w-[44vw] lg:max-w-[660px] text-left">
           {/* Upper Eyebrow Label */}
           <div className="flex items-center gap-3 mb-4 sm:mb-5">
