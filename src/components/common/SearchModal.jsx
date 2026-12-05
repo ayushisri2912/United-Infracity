@@ -13,9 +13,8 @@ export default function SearchModal() {
   const sampleSearchableProjects = [
     { title: 'United Grand Residences', category: 'Residential', path: '/projects/residential' },
     { title: 'Aura Business Tower', category: 'Commercial', path: '/projects/commercial' },
-    { title: 'United Imperial Township', category: 'Township', path: '/projects/township' },
+    { title: 'United Orchid Heights', category: 'Township', path: '/united-orchid-heights' },
     { title: 'United Commercial Square', category: 'Commercial', path: '/projects/commercial' },
-    { title: 'The Sovereign Estates', category: 'Completed', path: '/projects/completed' },
   ];
 
   const results = query.trim() === ''

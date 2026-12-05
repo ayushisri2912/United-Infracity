@@ -12,7 +12,7 @@ export default function FeaturedVideoSection({ onPlayVideo }) {
       quote:
         'Our experience with United Infracity exceeded every expectation. The quality, professionalism, and commitment made our dream home a reality.',
       stars: 5,
-      thumbnail: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
+      thumbnail: '/images/neo c.webp',
       videoUrl: '/images/house-vid.mp4',
       propertyDetails: '7,500 Sq. Ft. Custom Mansion • Handed over in 2024'
     },

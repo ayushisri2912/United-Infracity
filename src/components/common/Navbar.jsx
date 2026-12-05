@@ -41,23 +41,16 @@ export default function Navbar() {
         { name: 'Management', path: '/about/management' }
       ]
     },
+    { name: 'United Orchid Heights', path: '/united-orchid-heights' },
+    { name: 'Testimonials', path: '/testimonials' },
+    { name: 'Blogs', path: '/blogs' },
     {
-      name: 'United Orchid Heights',
+      name: 'Media',
       path: null,
       dropdownOnly: true,
       submenu: [
-        { name: 'United Township', path: '/projects/township', filter: 'Township' },
-        { name: 'Completed Projects', path: '/projects/completed', filter: 'Completed' }
-      ]
-    },
-    { name: 'Testimonials', path: '/testimonials' },
-    {
-      name: 'Media',
-      path: '/blog',
-      submenu: [
-        { name: 'Blogs', path: '/blog' },
-        { name: 'News & Events', path: '/news-events' },
-        { name: 'Press & Coverage', path: '/press-coverage' }
+        { name: 'Gallery', path: '/gallery' },
+        { name: 'Media Coverages', path: '/media-coverages' }
       ]
     },
     { name: 'Contact Us', path: '/contact' }
@@ -132,7 +125,7 @@ export default function Navbar() {
           </div>
 
           {/* Center: Desktop Nav Items with Architectural Typography & Smooth Left-to-Right Golden Underline */}
-          <div className="hidden lg:flex items-stretch justify-center h-full gap-5 xl:gap-7 2xl:gap-8">
+          <div className="hidden lg:flex items-stretch justify-center h-full gap-4 xl:gap-6 2xl:gap-8">
             {menuStructure.map((item) => {
               const isActive =
                 location.pathname === item.path ||

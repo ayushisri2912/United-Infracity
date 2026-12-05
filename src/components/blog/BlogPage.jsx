@@ -32,7 +32,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
     readTime: '7 min read',
     excerpt: 'Exploring how next-generation smart infrastructure, private green belts, and zero-carbon building materials are redefining luxury living across modern Indian metropolitan corridors.',
     author: 'Anand V. Singhania',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1400&auto=format&fit=crop'
+    image: '/images/bird eye.webp'
   };
 
   const blogArticles = [
@@ -44,7 +44,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '5 min read',
       excerpt: 'An analysis of capital growth trajectories, rental yields, and wealth preservation through Grade-A commercial towers and prime luxury residences.',
       author: 'Rajesh Malhotra',
-      image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/hero_luxury_tower.webp'
     },
     {
       id: 'blog-2',
@@ -54,7 +54,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '6 min read',
       excerpt: 'Discover how double-height indoor gardens, dynamic natural lighting cascades, and organic stone finishes enhance wellness and cognitive calm in urban residences.',
       author: 'Priya Nambiar',
-      image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/dwg 2.webp'
     },
     {
       id: 'blog-3',
@@ -64,7 +64,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '4 min read',
       excerpt: 'How modern business parks with LEED Gold certification, smart access control, and sky lounges are attracting Fortune 500 enterprises.',
       author: 'Vikramaditya Oberoi',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/united_commercial.webp'
     },
     {
       id: 'blog-4',
@@ -74,7 +74,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '8 min read',
       excerpt: 'A deep technical dive into structural engineering innovations ensuring 100+ year durability for high-rise towers and luxury mansard roofs.',
       author: 'Dr. Kabir Mehta',
-      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/building.jpg'
     },
     {
       id: 'blog-5',
@@ -84,7 +84,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '5 min read',
       excerpt: 'From private temperature-controlled infinity pools to Michelin-star private dining rooms: what today’s elite homeowners expect.',
       author: 'Sunita Verma',
-      image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/pool.webp'
     },
     {
       id: 'blog-6',
@@ -94,7 +94,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '6 min read',
       excerpt: 'Examining the economic ripple effects of regional rapid transit lines on suburban luxury townships and integrated commercial hubs.',
       author: 'Arvind Roy',
-      image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/airport.webp'
     },
     {
       id: 'blog-7',
@@ -104,7 +104,7 @@ export default function BlogPage({ onOpenEnquire, onNavigateHome }) {
       readTime: '7 min read',
       excerpt: 'Floor plan strategies that seamlessly balance independent guest wings, private master suites, and expansive communal garden terraces.',
       author: 'Anand V. Singhania',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop'
+      image: '/images/living-room.webp'
     }
   ];
 

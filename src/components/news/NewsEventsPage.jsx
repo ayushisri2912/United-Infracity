@@ -20,7 +20,7 @@ export default function NewsEventsPage({ onOpenEnquire, onNavigateHome }) {
     category: 'MAJOR LAUNCH',
     date: 'August 11, 2026',
     location: 'Gurugram Metro Belt',
-    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1400&auto=format&fit=crop',
+    image: '/images/extff.webp',
     description: 'United Infracity Private Limited unveils its flagship 75-acre integrated township, featuring zero-carbon residences, Grade-A commercial suites, and a 10-acre private botanical park.'
   };
 

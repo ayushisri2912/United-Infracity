@@ -12,12 +12,11 @@ const Management = lazy(() => import('../pages/Management'));
 const ResidentialProjects = lazy(() => import('../pages/ResidentialProjects'));
 const CommercialProjects = lazy(() => import('../pages/CommercialProjects'));
 const TownshipProjects = lazy(() => import('../pages/TownshipProjects'));
-const CompletedProjects = lazy(() => import('../pages/CompletedProjects'));
 const GovernmentProjects = lazy(() => import('../pages/GovernmentProjects'));
 const Testimonials = lazy(() => import('../pages/Testimonials'));
 const Blog = lazy(() => import('../pages/Blog'));
+const Gallery = lazy(() => import('../pages/Gallery'));
 const NewsEvents = lazy(() => import('../pages/NewsEvents'));
-const PressCoverage = lazy(() => import('../pages/PressCoverage'));
 const Contact = lazy(() => import('../pages/Contact'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 
@@ -32,15 +31,17 @@ export default function AppRoutes() {
           <Route path="about/management" element={<Management />} />
           <Route path="projects/residential" element={<ResidentialProjects />} />
           <Route path="projects/commercial" element={<CommercialProjects />} />
-          <Route path="projects/township" element={<TownshipProjects />} />
-          <Route path="projects/united-township" element={<Navigate to="/projects/township" replace />} />
-          <Route path="united-township" element={<Navigate to="/projects/township" replace />} />
-          <Route path="projects/completed" element={<CompletedProjects />} />
+          <Route path="united-orchid-heights" element={<TownshipProjects />} />
+          <Route path="projects/township" element={<Navigate to="/united-orchid-heights" replace />} />
+          <Route path="projects/united-township" element={<Navigate to="/united-orchid-heights" replace />} />
+          <Route path="united-township" element={<Navigate to="/united-orchid-heights" replace />} />
           <Route path="projects/government" element={<GovernmentProjects />} />
           <Route path="testimonials" element={<Testimonials />} />
-          <Route path="blog" element={<Blog />} />
-          <Route path="news-events" element={<NewsEvents />} />
-          <Route path="press-coverage" element={<PressCoverage />} />
+          <Route path="blogs" element={<Blog />} />
+          <Route path="blog" element={<Navigate to="/blogs" replace />} />
+          <Route path="gallery" element={<Gallery />} />
+          <Route path="media-coverages" element={<NewsEvents />} />
+          <Route path="news-events" element={<Navigate to="/media-coverages" replace />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

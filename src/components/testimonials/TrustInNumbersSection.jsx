@@ -42,59 +42,51 @@ export default function TrustInNumbersSection() {
   ];
 
   useEffect(() => {
+    const node = sectionRef.current;
+    if (!node) return;
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setIsVisible(true);
+          observer.unobserve(node);
         }
       },
-      { threshold: 0.2 }
+      { threshold: 0.15 }
     );
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
+    observer.observe(node);
 
     return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current);
-      }
+      observer.unobserve(node);
     };
   }, []);
 
   return (
-    <section 
+    <section
       ref={sectionRef}
-      className="py-10 sm:py-14 lg:py-16 bg-[#141414] text-white relative overflow-hidden"
+      className="py-11 sm:py-12 lg:py-[50px] bg-[#F5F2EB] text-[#1C1C1C] border-t border-[#DED4BF]/70 relative"
     >
-      {/* Background Decorative Gold Subtle Grid Lines */}
-      <div className="absolute inset-0 opacity-5 bg-[linear-gradient(to_right,#C49D55_1px,transparent_1px),linear-gradient(to_bottom,#C49D55_1px,transparent_1px)] bg-[size:4rem_4rem]" />
-      
-      {/* Soft Ambient Gold Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[220px] bg-[#C49D55]/10 rounded-full blur-3xl pointer-events-none" />
-
-      <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14 relative z-10">
-        
+      <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
         {/* Compact Editorial Section Header */}
-        <div className="text-center max-w-2xl mx-auto space-y-2 mb-8 sm:mb-10">
-          <span className="font-montserrat text-xs font-semibold uppercase tracking-[0.35em] text-[#C49D55] block">
+        <div className="text-center max-w-2xl mx-auto space-y-2 mb-8 sm:mb-9">
+          <span className="font-montserrat text-xs font-semibold uppercase tracking-[0.35em] text-[#A18449] block">
             TRUST IN NUMBERS
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-white">
-            A Legacy Written In <span className="italic text-[#C49D55]">Numbers</span>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-[#1C1C1C]">
+            A Legacy Written In <span className="italic text-[#B99D65]">Numbers</span>
           </h2>
-          <p className="font-montserrat text-xs sm:text-sm text-stone-300 font-light leading-relaxed max-w-xl mx-auto">
+          <p className="font-montserrat text-xs sm:text-sm text-[#65615A] font-normal leading-relaxed max-w-xl mx-auto">
             Decades of architectural brilliance, structural perfection, and unwavering client trust.
           </p>
         </div>
 
         {/* Compact Luxury Counters Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-stretch">
           {stats.map((stat) => (
             <CounterCard key={stat.id} stat={stat} isVisible={isVisible} />
           ))}
         </div>
-
       </div>
     </section>
   );
@@ -130,31 +122,36 @@ function CounterCard({ stat, isVisible }) {
   const Icon = stat.icon;
 
   return (
-    <div className="relative group p-5 sm:p-6 bg-white/[0.03] border border-[#C49D55]/20 hover:border-[#C49D55]/60 hover:bg-white/[0.06] transition-all duration-300 text-center flex flex-col items-center justify-center space-y-3 shadow-lg">
-      
+    <div className="relative group h-full p-5 sm:p-6 bg-white border border-[#DED4BF] hover:border-[#B99D65] hover:-translate-y-1 transition-all duration-300 ease-out text-center flex flex-col items-center justify-center space-y-3 shadow-[0_2px_10px_rgba(28,28,28,0.03)] hover:shadow-[0_10px_24px_rgba(161,132,73,0.1)]">
       {/* Icon Badge */}
-      <div className="w-10 h-10 rounded-full bg-[#C49D55]/10 border border-[#C49D55]/30 flex items-center justify-center text-[#C49D55] group-hover:scale-110 transition-transform duration-300">
+      <div className="w-10 h-10 rounded-full bg-[#F5F0E5] border border-[#DED4BF] group-hover:border-[#B99D65] flex items-center justify-center text-[#A18449] transition-colors duration-300">
         <Icon className="w-4 h-4" />
       </div>
 
       {/* Large Luxury Number Display - Single Line Aligned */}
-      <div className="font-serif text-3xl sm:text-4xl lg:text-[40px] font-normal text-white tracking-tight leading-none flex items-baseline justify-center whitespace-nowrap">
-        <span className="text-[#C49D55]">{count.toLocaleString()}</span>
-        <span className="text-[#C49D55] font-light ml-1">{stat.suffix}</span>
+      <div
+        className="font-serif text-3xl sm:text-4xl lg:text-[40px] font-normal text-[#A18449] tracking-tight leading-none flex items-baseline justify-center whitespace-nowrap"
+        style={{
+          fontVariantNumeric: 'lining-nums tabular-nums',
+          fontFeatureSettings: '"lnum" 1, "tnum" 1'
+        }}
+      >
+        <span>{count.toLocaleString()}</span>
+        {stat.suffix && <span className="font-light ml-1">{stat.suffix}</span>}
       </div>
 
       {/* Counter Label & Sublabel */}
-      <div className="space-y-0.5 pt-0.5">
-        <h3 className="font-montserrat text-xs sm:text-[13px] font-bold tracking-wider text-stone-100 uppercase">
+      <div className="space-y-1 pt-0.5">
+        <h3 className="font-montserrat text-xs sm:text-[13px] font-bold tracking-wider text-[#1C1C1C] uppercase">
           {stat.label}
         </h3>
-        <p className="font-montserrat text-[11px] sm:text-xs text-stone-400 font-light">
+        <p className="font-montserrat text-[11px] sm:text-xs text-[#65615A] font-normal">
           {stat.sublabel}
         </p>
       </div>
 
-      {/* Thin Gold Underline Accent on Hover */}
-      <div className="w-8 h-[1px] bg-[#C49D55]/30 group-hover:w-16 group-hover:bg-[#C49D55] transition-all duration-300 mt-0.5" />
+      {/* Minimal Champagne Gold Decorative Line */}
+      <div className="w-9 h-[1px] bg-[#B99D65]/60 group-hover:w-14 group-hover:bg-[#B99D65] transition-all duration-300 mt-0.5" />
     </div>
   );
 }

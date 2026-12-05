@@ -3,48 +3,19 @@ import HeroSection from './HeroSection';
 import FeaturedVideoSection from './FeaturedVideoSection';
 import CustomerStoriesSection from './CustomerStoriesSection';
 import TrustInNumbersSection from './TrustInNumbersSection';
-import CustomerGallerySection from './CustomerGallerySection';
-import CtaSection from './CtaSection';
 import VideoModal from './VideoModal';
-import ImageLightboxModal from '../common/ImageLightboxModal';
-import { ArrowUp } from 'lucide-react';
 
-export default function TestimonialsPage({ onOpenEnquire, onNavigateHome }) {
+export default function TestimonialsPage() {
   const [selectedVideo, setSelectedVideo] = useState(null);
-  const [selectedImage, setSelectedImage] = useState(null);
-  const [showScrollTop, setShowScrollTop] = useState(false);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-
-    const handleScroll = () => {
-      if (window.scrollY > 500) {
-        setShowScrollTop(true);
-      } else {
-        setShowScrollTop(false);
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   const handleWatchStoriesClick = () => {
     const el = document.getElementById('featured-story-section');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
-  const handleExploreProjectsClick = () => {
-    if (onNavigateHome) {
-      onNavigateHome();
-    } else {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
@@ -63,27 +34,11 @@ export default function TestimonialsPage({ onOpenEnquire, onNavigateHome }) {
       {/* 4. TRUST IN NUMBERS SECTION */}
       <TrustInNumbersSection />
 
-      {/* 5. CUSTOMER GALLERY MASONRY SECTION */}
-      <CustomerGallerySection onSelectImage={(img) => setSelectedImage(img)} />
-
-      {/* 6. CALL TO ACTION SECTION */}
-      <CtaSection
-        onExploreProjectsClick={handleExploreProjectsClick}
-        onOpenEnquire={onOpenEnquire}
-      />
-
       {/* VIDEO MODAL */}
       <VideoModal
         isOpen={Boolean(selectedVideo)}
         onClose={() => setSelectedVideo(null)}
         videoStory={selectedVideo}
-      />
-
-      {/* IMAGE LIGHTBOX MODAL */}
-      <ImageLightboxModal
-        isOpen={Boolean(selectedImage)}
-        onClose={() => setSelectedImage(null)}
-        selectedImage={selectedImage}
       />
     </div>
   );

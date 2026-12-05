@@ -123,7 +123,7 @@ export default function LuxuryInteriors() {
   return (
     <section
       ref={sectionRef}
-      className="bg-white py-11 sm:py-12 lg:py-[52px] overflow-hidden"
+      className="bg-white pt-11 pb-7 sm:pt-12 sm:pb-8 lg:pt-[52px] lg:pb-9 overflow-hidden"
     >
       {/* Container width matched identically to Navbar and ProjectOverview */}
       <div className="max-w-[1550px] w-full mx-auto px-4 sm:px-8 lg:px-14">
@@ -178,11 +178,11 @@ export default function LuxuryInteriors() {
             </div>
           </div>
 
-          {/* Right: Master Bedroom Staggered Slightly Lower (40%) */}
-          <div className="group w-full lg:mt-12 xl:mt-14">
+          {/* Right: Master Bedroom Top-Aligned With Left Image (40%) */}
+          <div className="group w-full">
             <div
               ref={bedroomRevealRef}
-              className="relative w-full h-[220px] sm:h-[280px] lg:h-[295px] xl:h-[320px] overflow-hidden rounded-none bg-[#EAE6DC]"
+              className="relative w-full h-[220px] sm:h-[280px] lg:h-[345px] xl:h-[376px] overflow-hidden rounded-none bg-[#EAE6DC]"
             >
               <img
                 src="/assets/interiors/bed11.webp"
@@ -204,7 +204,7 @@ export default function LuxuryInteriors() {
         </div>
 
         {/* Row 2: Minimal Text Content (Left) & Wide Landscape Kitchen (Right) */}
-        <div className="mt-10 sm:mt-12 lg:mt-14 grid grid-cols-1 lg:grid-cols-[38fr_62fr] items-center gap-6 sm:gap-8 lg:gap-12">
+        <div className="mt-6 sm:mt-7 lg:mt-8 grid grid-cols-1 lg:grid-cols-[38fr_62fr] items-center gap-6 sm:gap-8 lg:gap-12">
           {/* Left: Kitchen Editorial Copy */}
           <div
             ref={kitchenTextRef}

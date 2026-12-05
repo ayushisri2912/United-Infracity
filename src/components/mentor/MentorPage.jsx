@@ -51,7 +51,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       vertical: 'Luxury Hospitality',
       badge: '5-Star IHG Brand',
       image: '/images/image (2).webp',
-      route: '/projects/completed',
+      route: null,
       summary: 'Premier 5-star international hotel featuring 192 luxury rooms and 50,000+ sq. ft. banqueting.',
       specs: [
         { label: 'Rooms', value: '192 Luxury Rooms' },
@@ -66,7 +66,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       vertical: 'K-12 Education',
       badge: 'Kanpur Road Campus',
       image: '/images/image (4).webp',
-      route: '/projects/completed',
+      route: null,
       summary: 'Premier CBSE K–12 institution spread across 7+ acres with modern academic and sports infrastructure.',
       specs: [
         { label: 'Campus Area', value: '7+ Acres' },
@@ -534,15 +534,17 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
                 </div>
 
                 {/* Card Action Link: Direct Submenu Navigation Based on Project */}
-                <div className="px-5 sm:px-6 pb-5 pt-1 border-t border-stone-200/60 bg-[#FAF8F5]">
-                  <button
-                    onClick={() => handleProjectNavigation(project.route)}
-                    className="w-full py-2.5 px-4 rounded-lg bg-white hover:bg-[#111111] text-[#111111] hover:text-[#C5A059] border border-stone-300 hover:border-[#C5A059] text-xs font-bold uppercase tracking-widest transition-all duration-300 flex items-center justify-between cursor-pointer group/btn shadow-xs hover:shadow-md"
-                  >
-                    <span>View Project In {project.category.includes('COMPLETED') ? 'Completed' : project.category.includes('COMMERCIAL') ? 'Commercial' : 'Residential'} Portfolio</span>
-                    <ArrowRight className="w-4 h-4 text-[#C5A059] group-hover/btn:translate-x-1.5 transition-transform" />
-                  </button>
-                </div>
+                {project.route && (
+                  <div className="px-5 sm:px-6 pb-5 pt-1 border-t border-stone-200/60 bg-[#FAF8F5]">
+                    <button
+                      onClick={() => handleProjectNavigation(project.route)}
+                      className="w-full py-2.5 px-4 rounded-lg bg-white hover:bg-[#111111] text-[#111111] hover:text-[#C5A059] border border-stone-300 hover:border-[#C5A059] text-xs font-bold uppercase tracking-widest transition-all duration-300 flex items-center justify-between cursor-pointer group/btn shadow-xs hover:shadow-md"
+                    >
+                      <span>View Project In {project.category.includes('COMMERCIAL') ? 'Commercial' : 'Residential'} Portfolio</span>
+                      <ArrowRight className="w-4 h-4 text-[#C5A059] group-hover/btn:translate-x-1.5 transition-transform" />
+                    </button>
+                  </div>
+                )}
 
               </div>
             ))}

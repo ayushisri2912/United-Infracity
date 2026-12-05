@@ -128,7 +128,7 @@ const NewsEventsSection = () => {
           <div className="group">
 
             <Link
-              to="/news-events"
+              to="/media-coverages"
               className="event-image block relative overflow-hidden h-[230px] sm:h-[270px] lg:h-[300px]"
             >
               <img
@@ -161,7 +161,7 @@ const NewsEventsSection = () => {
               </p>
 
               <Link
-                to="/news-events"
+                to="/media-coverages"
                 className="inline-flex items-center gap-3 mt-3 text-[#C49D55] text-xs uppercase tracking-widest"
               >
                 Explore Event
@@ -186,7 +186,7 @@ const NewsEventsSection = () => {
 
                 {/* Event Image */}
                 <Link
-                  to="/news-events"
+                  to="/media-coverages"
                   className="event-image block overflow-hidden h-[180px]"
                 >
                   <img
@@ -214,7 +214,7 @@ const NewsEventsSection = () => {
                   </p>
 
                   <Link
-                    to="/news-events"
+                    to="/media-coverages"
                     className="inline-flex items-center gap-2 text-[#C49D55] text-xs uppercase tracking-wider mt-3"
                   >
                     Read More
@@ -232,7 +232,7 @@ const NewsEventsSection = () => {
         <div className="flex justify-center mt-6 md:mt-7">
 
           <Link
-            to="/news-events"
+            to="/media-coverages"
             className="group inline-flex items-center justify-center gap-4 bg-[#141414] border border-[#C49D55] px-7 py-3.5 text-[#C49D55] text-xs font-medium uppercase tracking-[0.15em] transition-all duration-500 hover:bg-[#C49D55] hover:text-[#141414]"
           >
             View All News & Events

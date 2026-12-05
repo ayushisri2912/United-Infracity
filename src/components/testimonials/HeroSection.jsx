@@ -14,7 +14,7 @@ export default function HeroSection({ onWatchStoriesClick }) {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2400&auto=format&fit=crop"
+          src="/images/holiday-in-pool.webp"
           alt="United Infracity Luxury Estate"
           className="w-full h-full object-cover object-center"
         />

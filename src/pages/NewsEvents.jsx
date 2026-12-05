@@ -8,7 +8,13 @@ export default function NewsEvents() {
   const navigate = useNavigate();
 
   useEffect(() => {
+    const previousTitle = document.title;
+    document.title = 'Media Coverages | United Infracity Pvt. Ltd.';
     window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    return () => {
+      document.title = previousTitle;
+    };
   }, []);
 
   return (

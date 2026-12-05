@@ -7,7 +7,7 @@ export default function ContactHeroBanner() {
       {/* High-Resolution Corporate Real Estate Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000&auto=format&fit=crop"
+          src="/images/final9 (2).webp"
           alt="United Infracity Corporate Office"
           className="w-full h-full object-cover object-center filter brightness-[0.7] contrast-[1.05]"
         />

@@ -10,7 +10,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Grand Living Room Interior',
       category: 'Modern Interiors',
       project: 'The Sovereign Estates',
-      image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1200&auto=format&fit=crop',
+      image: '/images/living-room.webp',
       span: 'col-span-1 md:col-span-2 md:row-span-2',
       aspect: 'aspect-[4/3] md:aspect-auto md:h-full min-h-[340px]'
     },
@@ -19,7 +19,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Happy Residents & Handover Ceremony',
       category: 'Happy Families',
       project: 'United Grand Towers',
-      image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/CHILD.webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3]'
     },
@@ -28,7 +28,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Luxury Apartments Facade',
       category: 'Luxury Apartments',
       project: 'United Sovereign Estates',
-      image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/fr (2).webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3]'
     },
@@ -37,7 +37,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Royal Clubhouse & Olympic Pool',
       category: 'Clubhouse',
       project: 'The Sovereign Manor',
-      image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/pool.1.webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3]'
     },
@@ -46,7 +46,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Manicured Botanical Gardens',
       category: 'Landscape',
       project: 'United Township Boulevard',
-      image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/bird eye.webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3]'
     },
@@ -55,7 +55,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Architectural Exterior Illumination',
       category: 'Building Exterior',
       project: 'Aura Commercial Towers',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/night1.webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3]'
     },
@@ -64,7 +64,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Penthouse Sky Deck Lounge',
       category: 'Luxury Apartments',
       project: 'Grand Sky Residency',
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/united_residences.webp',
       span: 'col-span-1',
       aspect: 'aspect-[4/3] md:h-full'
     },
@@ -73,7 +73,7 @@ export default function CustomerGallerySection({ onSelectImage }) {
       title: 'Private Infinity Villa Oasis',
       category: 'Modern Interiors',
       project: 'The Sovereign Estates',
-      image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1000&auto=format&fit=crop',
+      image: '/images/bedroom.webp',
       span: 'col-span-1 md:col-span-2',
       aspect: 'aspect-[4/3] md:aspect-[21/9]'
     }

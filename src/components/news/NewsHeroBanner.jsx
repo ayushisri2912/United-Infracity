@@ -6,8 +6,8 @@ export default function NewsHeroBanner() {
       {/* High-Resolution Luxury Real Estate Background matching About Page style */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=2000&auto=format&fit=crop"
-          alt="United Infracity Corporate Milestone"
+          src="/images/CHILD.webp"
+          alt="United Infracity Media Coverages"
           className="w-full h-full object-cover object-center scale-105"
         />
         {/* Balanced Overlays matching About Page Hero */}
@@ -20,7 +20,7 @@ export default function NewsHeroBanner() {
         
         {/* Eyebrow Label matching About Page */}
         <span className="text-xs sm:text-sm font-semibold tracking-[0.3em] text-[#C49D55] uppercase block drop-shadow">
-          News & Events
+          Media Coverages
         </span>
 
         {/* Main Large Heading matching About Page Hero */}

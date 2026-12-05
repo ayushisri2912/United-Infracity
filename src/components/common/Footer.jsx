@@ -168,7 +168,9 @@ export default function Footer() {
                 { name: 'About Us', path: '/about' },
                 { name: 'Projects', path: '/projects/residential' },
                 { name: 'Testimonials', path: '/testimonials' },
-                { name: 'Media', path: '/blog' },
+                { name: 'Blogs', path: '/blogs' },
+                { name: 'Gallery', path: '/gallery' },
+                { name: 'Media Coverages', path: '/media-coverages' },
                 { name: 'Contact Us', path: '/contact' }
               ].map((item) => (
                 <li key={item.name}>
@@ -193,8 +195,7 @@ export default function Footer() {
               {[
                 { name: 'Ongoing Residential', path: '/projects/residential' },
                 { name: 'Ongoing Commercial', path: '/projects/commercial' },
-                { name: 'United Township', path: '/projects/township' },
-                { name: 'Completed Landmarks', path: '/projects/completed' },
+                { name: 'United Orchid Heights', path: '/united-orchid-heights' },
                 { name: 'Government Projects', path: '/projects/government' }
               ].map((item) => (
                 <li key={item.path}>

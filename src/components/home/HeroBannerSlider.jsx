@@ -27,7 +27,7 @@ export default function HeroBannerSlider() {
       {/* Full Screen Architectural Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/herosection-img.webp"
+          src="/images/ff.webp"
           alt="United Orchid Heights"
           fetchPriority="high"
           className="w-full h-full object-cover object-[84%_30%] sm:object-[80%_30%] md:object-[76%_30%] lg:object-[74%_28%] select-none"

@@ -304,7 +304,7 @@ export default function ProjectEnquiry() {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img
           ref={bgImageRef}
-          src="/images/brand-story.webp"
+          src="/images/holiday-in-pool.webp"
           alt="United Orchid Heights Illuminated Evening Elevation"
           loading="lazy"
           className="w-full h-full object-cover object-[center_42%] block select-none will-change-transform"
