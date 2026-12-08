@@ -4,6 +4,7 @@ import { Download, ArrowUpRight } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import useImageReveal from '../../hooks/useImageReveal';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger);
@@ -202,7 +203,7 @@ export default function HeroSection() {
               {/* Primary Button: Explore Our Developments (from 1st image) */}
               <button
                 onClick={() => {
-                  navigate('/projects/residential');
+                  navigate(UNITED_ORCHID_HEIGHTS_ROUTE);
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
                 className="group relative inline-flex items-center justify-center gap-4 overflow-hidden bg-[#B29458] px-7 py-3.5 text-[#141414] transition-colors duration-500 hover:text-white cursor-pointer"

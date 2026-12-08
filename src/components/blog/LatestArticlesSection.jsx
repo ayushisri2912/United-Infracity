@@ -50,11 +50,15 @@ export default function LatestArticlesSection({ articles, onSelectArticle }) {
                   
                   {/* Publish Date & Read Time */}
                   <div className="flex items-center gap-3 text-[11px] sm:text-xs font-montserrat text-[#777777] font-normal">
-                    <span className="flex items-center gap-1.5">
-                      <Calendar className="w-3.5 h-3.5 text-[#C5A059]" />
-                      {item.date}
-                    </span>
-                    <span>•</span>
+                    {item.date && (
+                      <>
+                        <span className="flex items-center gap-1.5">
+                          <Calendar className="w-3.5 h-3.5 text-[#C5A059]" />
+                          {item.date}
+                        </span>
+                        <span>•</span>
+                      </>
+                    )}
                     <span className="flex items-center gap-1.5">
                       <Clock className="w-3.5 h-3.5 text-[#C5A059]" />
                       {item.readTime}

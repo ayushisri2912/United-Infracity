@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Maximize2, Sparkles } from 'lucide-react';
+import { Maximize2 } from 'lucide-react';
 
 export default function CustomerGallerySection({ onSelectImage }) {
   const [activeFilter, setActiveFilter] = useState('All');
@@ -91,17 +91,21 @@ export default function CustomerGallerySection({ onSelectImage }) {
         
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-10 gap-6">
-          <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#C49D55]/10 border border-[#C49D55]/30 text-[#C49D55] text-xs font-semibold uppercase tracking-[0.25em]">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>VISUAL SHOWCASE</span>
+          <div className="space-y-3">
+            <div className="inline-flex items-center gap-3">
+              <span className="text-xs font-semibold tracking-[0.25em] text-[#B99A55] uppercase">
+                VISUAL SHOWCASE
+              </span>
+              <span className="h-[1px] w-12 bg-[#B99A55]" />
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-[#141414]">
-              The Resident <span className="italic text-[#C49D55]">Gallery</span>
-            </h2>
-            <p className="font-montserrat text-xs sm:text-sm text-stone-600 font-light max-w-lg">
-              A curated visual glimpse into life, landscapes, and architectural luxury across United Infracity developments.
-            </p>
+            <div className="space-y-2">
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-[46px] font-normal tracking-tight text-[#111111] leading-[1.14]">
+                The Resident Gallery
+              </h2>
+              <p className="font-serif italic text-lg sm:text-xl text-[#B99A55] font-normal max-w-xl">
+                A curated visual glimpse into life, landscapes, and architectural luxury across United Infracity developments.
+              </p>
+            </div>
           </div>
 
           {/* Filter Categories Pills */}

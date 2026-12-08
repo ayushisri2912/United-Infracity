@@ -2,13 +2,14 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Building2 } from 'lucide-react';
 import { useModal } from '../../context/ModalContext';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 
 export default function PressCTA() {
   const navigate = useNavigate();
   const { openEnquire } = useModal();
 
   const handleViewProjects = () => {
-    navigate('/projects/residential');
+    navigate(UNITED_ORCHID_HEIGHTS_ROUTE);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 

@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import NewsHeroBanner from './NewsHeroBanner';
 import FeaturedNewsSection from './FeaturedNewsSection';
 import LatestNewsGrid from './LatestNewsGrid';
-import EventGallerySection from './EventGallerySection';
 import UpcomingEventsSection from './UpcomingEventsSection';
 import NewsNewsletterSection from './NewsNewsletterSection';
 import NewsDetailModal from './NewsDetailModal';
@@ -23,45 +22,6 @@ export default function NewsEventsPage({ onOpenEnquire, onNavigateHome }) {
     image: '/images/extff.webp',
     description: 'United Infracity Private Limited unveils its flagship 75-acre integrated township, featuring zero-carbon residences, Grade-A commercial suites, and a 10-acre private botanical park.'
   };
-
-  const latestNewsList = [
-    {
-      id: 'news-1',
-      title: 'United Sovereign Estates Handover Achieves Record 99.4% On-Time Completion Rating',
-      category: 'HANDOVER MILESTONE',
-      date: 'August 04, 2026',
-      location: 'Golf Course Extension',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop',
-      description: 'Over 450 luxury villa homeowners received key deliveries during an exclusive weekend ceremony hosted at The Sovereign Estates Clubhouse.'
-    },
-    {
-      id: 'news-2',
-      title: 'Aura Commercial Towers Awarded LEED Platinum Certification for Environmental Excellence',
-      category: 'SUSTAINABILITY AWARD',
-      date: 'July 27, 2026',
-      location: 'Financial District',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop',
-      description: 'Recognized for 45% lower energy consumption, smart solar facade glazing, and advanced greywater recycling systems.'
-    },
-    {
-      id: 'news-3',
-      title: 'United Infracity Wins "Most Trusted Luxury Developer of the Year" at Realty Awards',
-      category: 'CORPORATE AWARD',
-      date: 'July 15, 2026',
-      location: 'National Hospitality Center',
-      image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1000&auto=format&fit=crop',
-      description: 'Honored for architectural innovation, transparent customer relations, and structural engineering standards.'
-    },
-    {
-      id: 'news-4',
-      title: 'Community Green Initiative: 10,000 Saplings Planted Across Suburban Townships',
-      category: 'CSR INITIATIVE',
-      date: 'June 30, 2026',
-      location: 'Suburban Green Corridor',
-      image: 'https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?q=80&w=1000&auto=format&fit=crop',
-      description: 'United Infracity employees, resident families, and local school children joined hands to enrich urban biodiversity.'
-    }
-  ];
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -94,18 +54,12 @@ export default function NewsEventsPage({ onOpenEnquire, onNavigateHome }) {
         onSelectNews={(item) => setSelectedNews(item)}
       />
 
-      {/* 3. LATEST NEWS GRID */}
+      {/* 3. BRAND & LIFESTYLE CAMPAIGNS */}
       <LatestNewsGrid
-        newsList={latestNewsList}
-        onSelectNews={(item) => setSelectedNews(item)}
-      />
-
-      {/* 4. EVENT GALLERY */}
-      <EventGallerySection
         onOpenLightbox={(img) => setSelectedGalleryImage(img)}
       />
 
-      {/* 5. UPCOMING EVENTS TIMELINE */}
+      {/* 4. UPCOMING EVENTS TIMELINE */}
       <UpcomingEventsSection
         onRegisterEvent={(evt) => onOpenEnquire && onOpenEnquire()}
       />

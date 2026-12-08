@@ -29,6 +29,7 @@ export default function Footer() {
     }
   };
 
+  /* Preserved for future use when Official Media Channels are re-enabled
   const socialLinks = [
     {
       name: 'Instagram',
@@ -49,6 +50,7 @@ export default function Footer() {
       )
     }
   ];
+  */
 
   return (
     <footer id="footer" className="bg-[#161513] text-stone-200 border-t-4 border-[#D4AF37] pt-5 sm:pt-6 pb-2.5 sm:pb-3 relative overflow-hidden font-montserrat">
@@ -107,15 +109,16 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* PART 2: Main Content Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 py-4 sm:py-5 border-b border-stone-800 items-start">
+        {/* PART 2: Main Content Grid (Balanced 3-Column Layout) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-6 lg:gap-10 py-5 sm:py-6 border-b border-stone-800 items-start">
           
-          {/* Col 1: Corporate Profile & Social */}
-          <div className="space-y-4">
+          {/* Col 1: Corporate Profile & Official Details */}
+          <div className="md:col-span-4 space-y-2.5">
             <p className="text-stone-300 text-sm sm:text-[15px] leading-relaxed font-light">
                Thoughtfully designed spac
                           </p>
             
+            {/* Official Media Channels (Commented out for future use)
             <div className="pt-1">
               <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37] block mb-2.5">
                 Official Media Channels
@@ -136,6 +139,7 @@ export default function Footer() {
                 ))}
               </div>
             </div>
+            */}
 
             <div className="pt-0.5">
               <span className="text-xs text-stone-400">
@@ -158,20 +162,17 @@ export default function Footer() {
           </div>
 
           {/* Col 2: Navigation */}
-          <div className="space-y-3.5">
-            <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
+          <div className="md:col-span-3 space-y-2.5">
+            <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-1.5">
               Navigation
             </h4>
-            <ul className="space-y-2 font-light">
+            <ul className="space-y-1.5 font-light">
               {[
                 { name: 'Home', path: '/' },
                 { name: 'About Us', path: '/about' },
-                { name: 'Projects', path: '/projects/residential' },
                 { name: 'Testimonials', path: '/testimonials' },
                 { name: 'Blogs', path: '/blogs' },
-                { name: 'Gallery', path: '/gallery' },
-                { name: 'Media Coverages', path: '/media-coverages' },
-                { name: 'Contact Us', path: '/contact' }
+                { name: 'Gallery', path: '/gallery' }
               ].map((item) => (
                 <li key={item.name}>
                   <button
@@ -186,37 +187,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Col 3: Portfolios */}
-          <div className="space-y-3.5">
-            <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
-              Our Portfolios
-            </h4>
-            <ul className="space-y-2 font-light">
-              {[
-                { name: 'Ongoing Residential', path: '/projects/residential' },
-                { name: 'Ongoing Commercial', path: '/projects/commercial' },
-                { name: 'United Orchid Heights', path: '/united-orchid-heights' },
-                { name: 'Government Projects', path: '/projects/government' }
-              ].map((item) => (
-                <li key={item.path}>
-                  <button
-                    onClick={() => handleLinkClick(item.path)}
-                    className="group flex items-center gap-2 text-stone-300 hover:text-[#D4AF37] transition-colors text-left text-sm sm:text-[15px] cursor-pointer"
-                  >
-                    <ArrowRight className="w-4 h-4 text-[#D4AF37] opacity-70 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all shrink-0" />
-                    <span>{item.name}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Col 4: Corporate Headquarters & Official Contact */}
-          <div className="space-y-3.5">
-            <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-2">
+          {/* Col 3: Corporate Headquarters & Official Contact */}
+          <div className="sm:col-span-2 md:col-span-5 space-y-2.5">
+            <h4 className="font-serif font-bold text-white text-base sm:text-lg tracking-wider uppercase border-b border-[#D4AF37]/30 pb-1.5">
               Registered & Site Office
             </h4>
-            <div className="space-y-2.5 text-sm sm:text-[15px] text-stone-300 font-light leading-relaxed">
+            <div className="space-y-2 text-sm sm:text-[15px] text-stone-300 font-light leading-relaxed">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4.5 h-4.5 text-[#D4AF37] shrink-0 mt-0.5" />
                 <a

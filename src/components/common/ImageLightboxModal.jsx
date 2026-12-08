@@ -57,7 +57,7 @@ export default function ImageLightboxModal({ isOpen, onClose, selectedImage }) {
           <img
             src={selectedImage.image}
             alt={selectedImage.title}
-            className="max-h-[60vh] w-auto object-contain rounded-lg shadow-2xl"
+            className="max-h-[60vh] max-w-full w-auto h-auto object-contain rounded-lg shadow-2xl"
           />
         </div>
 

@@ -119,7 +119,7 @@ export default function AboutSection() {
       id: 'grand-clubhouse',
       number: '02',
       name: 'Grand Clubhouse',
-      image: '/images/grand-clubhouse.webp',
+      image: '/images/pool.webp',
       alt: 'Grand Clubhouse - United Orchid Heights'
     },
     {
@@ -156,13 +156,6 @@ export default function AboutSection() {
       name: 'EV Charging',
       image: '/images/ev-charging.webp',
       alt: 'EV Charging - United Orchid Heights'
-    },
-    {
-      id: 'dg-power-backup',
-      number: '08',
-      name: 'DG Power Backup',
-      image: '/images/dg-power-backup-system.webp',
-      alt: 'DG Power Backup - United Orchid Heights'
     },
     {
       id: 'banquet-hall',

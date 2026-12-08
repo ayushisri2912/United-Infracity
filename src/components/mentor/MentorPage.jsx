@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 import { Quote, Award, ShieldCheck, Building2, Sparkles, ArrowRight, CheckCircle2, Star, BookOpen, GraduationCap, Briefcase, Factory, Hotel, MapPin, ExternalLink, Calendar, Users } from 'lucide-react';
 
 if (typeof window !== 'undefined') {
@@ -81,7 +82,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       vertical: 'Hospitality',
       badge: 'By 2029 Delivery',
       image: '/images/image (1).webp',
-      route: '/projects/commercial',
+      route: UNITED_ORCHID_HEIGHTS_ROUTE,
       summary: 'Upcoming 5-star landmark development designed to international hospitality standards.',
       specs: [
         { label: 'Category', value: '5-Star Luxury' },
@@ -96,7 +97,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
       vertical: 'Real Estate',
       badge: '180 Luxury Units',
       image: '/images/ff.webp',
-      route: '/projects/residential',
+      route: UNITED_ORCHID_HEIGHTS_ROUTE,
       summary: '180 luxury apartments in Vrindavan Yojana with private balconies and full UP-RERA compliance.',
       specs: [
         { label: 'Apartments', value: '180 Units' },
@@ -565,7 +566,7 @@ export default function MentorPage({ onOpenEnquire, onNavigateHome }) {
             </div>
             
             <button
-              onClick={() => handleProjectNavigation('/projects/residential')}
+              onClick={() => handleProjectNavigation(UNITED_ORCHID_HEIGHTS_ROUTE)}
               className="whitespace-nowrap px-8 py-4 bg-[#C5A059] hover:bg-[#B38F24] text-stone-950 text-xs font-bold uppercase tracking-widest rounded-xl shadow-lg hover:shadow-xl transition-all cursor-pointer hover:scale-105"
             >
               Explore Full Portfolio

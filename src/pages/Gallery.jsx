@@ -4,6 +4,7 @@ import CustomerGallerySection from '../components/testimonials/CustomerGallerySe
 import CtaSection from '../components/testimonials/CtaSection';
 import ImageLightboxModal from '../components/common/ImageLightboxModal';
 import { useModal } from '../context/ModalContext';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../constants/routes';
 
 export default function Gallery() {
   const { openEnquire } = useModal();
@@ -21,7 +22,7 @@ export default function Gallery() {
   }, []);
 
   const handleExploreProjectsClick = () => {
-    navigate('/projects/residential');
+    navigate(UNITED_ORCHID_HEIGHTS_ROUTE);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 

@@ -1,15 +1,13 @@
 import React from 'react';
 import { MapPin, ArrowRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
-import { useModal } from '../../context/ModalContext';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 
 export default function HeroBannerSlider() {
   const navigate = useNavigate();
-  const { setActiveProjectFilter } = useModal();
 
   const handleExplore = () => {
-    setActiveProjectFilter('Residential');
-    navigate('/projects/residential');
+    navigate(UNITED_ORCHID_HEIGHTS_ROUTE);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 

@@ -73,11 +73,15 @@ export default function ArticleDetailModal({ isOpen, onClose, article, onSelectR
           <div className="space-y-6">
             
             <div className="flex items-center gap-4 text-xs font-montserrat text-[#66625A] font-light">
-              <span className="flex items-center gap-1.5">
-                <Calendar className="w-4 h-4 text-[#C6A15B]" />
-                {article.date}
-              </span>
-              <span>•</span>
+              {article.date && (
+                <>
+                  <span className="flex items-center gap-1.5">
+                    <Calendar className="w-4 h-4 text-[#C6A15B]" />
+                    {article.date}
+                  </span>
+                  <span>•</span>
+                </>
+              )}
               <span className="flex items-center gap-1.5">
                 <Clock className="w-4 h-4 text-[#C6A15B]" />
                 {article.readTime}
@@ -98,7 +102,7 @@ export default function ArticleDetailModal({ isOpen, onClose, article, onSelectR
                   {article.author || 'United Editorial Team'}
                 </h4>
                 <p className="font-montserrat text-xs text-[#66625A] font-light">
-                  Senior Real Estate & Urban Planning Contributor
+                  {article.content ? 'Official Project & Neighbourhood Insights' : 'Senior Real Estate & Urban Planning Contributor'}
                 </p>
               </div>
             </div>
@@ -116,51 +120,90 @@ export default function ArticleDetailModal({ isOpen, onClose, article, onSelectR
           {/* Article Body Content Paragraphs */}
           <div className="space-y-6 font-montserrat text-sm sm:text-base text-[#1C1C1A] font-light leading-relaxed">
             <p className="text-base sm:text-lg text-stone-800 font-normal leading-relaxed first-letter:text-5xl first-letter:font-serif first-letter:font-bold first-letter:text-[#C6A15B] first-letter:mr-3 first-letter:float-left">
-              {article.excerpt}
+              {article.content ? article.content.lead : article.excerpt}
             </p>
 
-            <p>
-              As India’s luxury real estate landscape experiences an unprecedented renaissance, discerning buyers and institutional investors are demanding architectures that blend environmental intelligence with high-end luxury. The paradigm has shifted from basic luxury finishes to holistic ecosystem living.
-            </p>
+            {article.content ? (
+              <>
+                {article.content.paragraphs.map((para, idx) => (
+                  <p key={idx}>{para}</p>
+                ))}
 
-            {/* Editorial Pull Quote Box */}
-            <blockquote className="my-8 p-8 rounded-xl bg-white border-l-4 border-[#C6A15B] shadow-xs space-y-2">
-              <p className="font-serif text-2xl sm:text-3xl text-[#111111] italic leading-snug">
-                "Real estate excellence is no longer measured solely by square footage, but by spatial harmony, structural longevity, and sustainable engineering."
-              </p>
-              <cite className="block font-montserrat text-xs font-bold text-[#C5A059] uppercase tracking-wider not-italic pt-2">
-                — {article.author}
-              </cite>
-            </blockquote>
+                <blockquote className="my-8 p-8 rounded-xl bg-white border-l-4 border-[#C6A15B] shadow-xs space-y-2">
+                  <p className="font-serif text-2xl sm:text-3xl text-[#111111] italic leading-snug">
+                    "{article.content.quote}"
+                  </p>
+                  <cite className="block font-montserrat text-xs font-bold text-[#C5A059] uppercase tracking-wider not-italic pt-2">
+                    — {article.author || 'United Infracity'}
+                  </cite>
+                </blockquote>
 
-            <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#111111] pt-4">
-              Structural Innovation & Timeless Value
-            </h3>
+                <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#111111] pt-4">
+                  {article.content.subheading}
+                </h3>
 
-            <p>
-              Developments by United Infracity Private Limited incorporate Grade-A structural standards, energy-efficient climate envelope design, and curated biophilic landscaped courtyards. Every sq. ft. is engineered for 100+ year structural resilience.
-            </p>
+                <p>{article.content.closingParagraph}</p>
 
-            {/* Bulleted Takeaways */}
-            <div className="p-6 rounded-xl bg-white border border-[#E8DCC8] space-y-3 my-6">
-              <h4 className="font-montserrat font-bold text-xs uppercase tracking-wider text-[#C6A15B]">
-                Key Industry Takeaways
-              </h4>
-              <ul className="space-y-2 font-montserrat text-xs sm:text-sm text-stone-700">
-                <li className="flex items-start gap-2">
-                  <span className="text-[#C6A15B] font-bold">•</span>
-                  <span><strong>Capital Appreciation:</strong> Integrated luxury townships maintain a 18-24% higher long-term resale premium.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-[#C6A15B] font-bold">•</span>
-                  <span><strong>Acoustic & Thermal Comfort:</strong> Double-glazed Low-E facade glass reduces heat ingress by up to 40%.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-[#C6A15B] font-bold">•</span>
-                  <span><strong>Wellness Architecture:</strong> Dedicated oxygenating gardens and private clubhouse amenities boost resident well-being.</span>
-                </li>
-              </ul>
-            </div>
+                <div className="p-6 rounded-xl bg-white border border-[#E8DCC8] space-y-3 my-6">
+                  <h4 className="font-montserrat font-bold text-xs uppercase tracking-wider text-[#C6A15B]">
+                    {article.content.takeawaysTitle}
+                  </h4>
+                  <ul className="space-y-2 font-montserrat text-xs sm:text-sm text-stone-700">
+                    {article.content.takeaways.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="text-[#C6A15B] font-bold">•</span>
+                        <span><strong>{item.label}:</strong> {item.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </>
+            ) : (
+              <>
+                <p>
+                  As India’s luxury real estate landscape experiences an unprecedented renaissance, discerning buyers and institutional investors are demanding architectures that blend environmental intelligence with high-end luxury. The paradigm has shifted from basic luxury finishes to holistic ecosystem living.
+                </p>
+
+                {/* Editorial Pull Quote Box */}
+                <blockquote className="my-8 p-8 rounded-xl bg-white border-l-4 border-[#C6A15B] shadow-xs space-y-2">
+                  <p className="font-serif text-2xl sm:text-3xl text-[#111111] italic leading-snug">
+                    "Real estate excellence is no longer measured solely by square footage, but by spatial harmony, structural longevity, and sustainable engineering."
+                  </p>
+                  <cite className="block font-montserrat text-xs font-bold text-[#C5A059] uppercase tracking-wider not-italic pt-2">
+                    — {article.author}
+                  </cite>
+                </blockquote>
+
+                <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#111111] pt-4">
+                  Structural Innovation & Timeless Value
+                </h3>
+
+                <p>
+                  Developments by United Infracity Private Limited incorporate Grade-A structural standards, energy-efficient climate envelope design, and curated biophilic landscaped courtyards. Every sq. ft. is engineered for 100+ year structural resilience.
+                </p>
+
+                {/* Bulleted Takeaways */}
+                <div className="p-6 rounded-xl bg-white border border-[#E8DCC8] space-y-3 my-6">
+                  <h4 className="font-montserrat font-bold text-xs uppercase tracking-wider text-[#C6A15B]">
+                    Key Industry Takeaways
+                  </h4>
+                  <ul className="space-y-2 font-montserrat text-xs sm:text-sm text-stone-700">
+                    <li className="flex items-start gap-2">
+                      <span className="text-[#C6A15B] font-bold">•</span>
+                      <span><strong>Capital Appreciation:</strong> Integrated luxury townships maintain a 18-24% higher long-term resale premium.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="text-[#C6A15B] font-bold">•</span>
+                      <span><strong>Acoustic & Thermal Comfort:</strong> Double-glazed Low-E facade glass reduces heat ingress by up to 40%.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                      <span className="text-[#C6A15B] font-bold">•</span>
+                      <span><strong>Wellness Architecture:</strong> Dedicated oxygenating gardens and private clubhouse amenities boost resident well-being.</span>
+                    </li>
+                  </ul>
+                </div>
+              </>
+            )}
           </div>
 
           {/* Footer Action Bar */}

@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 import {
   Compass,
   Building2,
@@ -416,7 +417,7 @@ export default function BrandPage({ onOpenEnquire, onSelectSection, onNavigateHo
     if (onSelectSection) {
       onSelectSection('projects');
     } else {
-      navigate('/projects/residential');
+      navigate(UNITED_ORCHID_HEIGHTS_ROUTE);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };

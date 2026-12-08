@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, X, MapPin, Building } from 'lucide-react';
 import { useModal } from '../../context/ModalContext';
+import { UNITED_ORCHID_HEIGHTS_ROUTE } from '../../constants/routes';
 
 export default function SearchModal() {
   const { isSearchOpen, closeSearch, setActiveProjectFilter } = useModal();
@@ -11,10 +12,10 @@ export default function SearchModal() {
   if (!isSearchOpen) return null;
 
   const sampleSearchableProjects = [
-    { title: 'United Grand Residences', category: 'Residential', path: '/projects/residential' },
-    { title: 'Aura Business Tower', category: 'Commercial', path: '/projects/commercial' },
-    { title: 'United Orchid Heights', category: 'Township', path: '/united-orchid-heights' },
-    { title: 'United Commercial Square', category: 'Commercial', path: '/projects/commercial' },
+    { title: 'United Grand Residences', category: 'Residential', path: UNITED_ORCHID_HEIGHTS_ROUTE },
+    { title: 'Aura Business Tower', category: 'Commercial', path: UNITED_ORCHID_HEIGHTS_ROUTE },
+    { title: 'United Orchid Heights', category: 'Township', path: UNITED_ORCHID_HEIGHTS_ROUTE },
+    { title: 'United Commercial Square', category: 'Commercial', path: UNITED_ORCHID_HEIGHTS_ROUTE },
   ];
 
   const results = query.trim() === ''
